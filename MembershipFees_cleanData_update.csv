@@ -1,0 +1,966 @@
+﻿Society,Society Size,Paid staff,membership_type,membership_fee,membership_length,membership_sliding scale,membership_sliding scale type,annual meeting_registration fee,annual meeting_reduced fee,annual meeting_duration_days,annual meeting_meals,annual meeting_location,Learning_web based,Learning_in person,Periodicals and Publishing_flagship journal online,Periodicals and Publishing_flagship journal physical,Periodicals and Publishing_publishing benefits,Periodicals and Publishing_magazines,Periodicals and Publishing_other peer reviewed,Periodicals and Publishing_other non peer reviewed,Networking and career advancement_society leadership eligible,Networking and career advancement_voting eligible,Networking and career advancement_grants and awards eligible,Networking and career advancement_membership directory,Networking and career advancement_job board access,Networking and career advancement_mentorship program,Networking and career advancement_other,Other_reciprocal membership,Other_product discounts,Other_insurance products,Other_other
+Academy of Nutrition and Dietetics,NA,NA,affiliate,170,12,0,,520,1,4,0.5,convention center,0.5,0,1,0.5,0.5,0,1,1,0,0,1,0,1,1,0,0,1,0,1
+Academy of Nutrition and Dietetics,NA,NA,emerging nations,170,12,1,,270,1,4,0.5,convention center,1,0,1,0.5,0.5,0,1,1,0.5,0.5,1,0,1,1,1,0,1,1,1
+Academy of Nutrition and Dietetics,NA,NA,non-member,0,12,0,,765,0,4,0.5,convention center,0.5,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+Academy of Nutrition and Dietetics,NA,NA,regular,234,12,1,career stage,520,1,4,0.5,convention center,1,0,1,0.5,0.5,0,1,1,1,1,1,0,1,1,1,0,1,1,1
+Academy of Nutrition and Dietetics,NA,NA,retired,117,12,0,,350,1,4,0.5,convention center,1,0,1,0.5,0.5,0,1,1,1,1,1,0,1,1,0,0,1,1,1
+Academy of Nutrition and Dietetics,NA,NA,"trainee, undergraduate OR graduate",58,12,0,,270,1,4,0.5,convention center,1,0,1,0.5,0.5,0,1,1,0.5,1,1,0,1,1,1,0,1,1,1
+AcademyHealth ,NA,NA,affiliate,50,12,0,,495,1,4,1,convention center,1,0,0.5,0,0,0,0,1,1,1,1,0,1,0,1,0,0,0,0
+AcademyHealth ,NA,NA,early career,175,12,0,,785,1,4,1,convention center,1,0,0.5,0,0,0,0,1,1,1,1,0,1,0,1,0,0,0,0
+AcademyHealth ,NA,NA,international,275,12,0,,1125,1,4,1,convention center,1,0,0.5,0,0,0,0,1,1,1,1,0,1,0,1,0,0,0,0
+AcademyHealth ,NA,NA,non-member,0,12,0,,1450,1,4,1,convention center,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+AcademyHealth ,NA,NA,regular,275,12,0,,1125,1,4,1,convention center,1,0,0.5,0,0,0,0,1,1,1,1,0,1,0,1,0,0,0,0
+AcademyHealth ,NA,NA,retired,100,12,0,,1125,1,4,1,convention center,1,0,0.5,0,0,0,0,1,1,1,1,0,1,0,1,0,0,0,0
+AcademyHealth ,NA,NA,"trainee, postgraduate",175,12,0,,785,1,4,1,convention center,1,0,0.5,0,0,0,0,1,1,1,1,0,1,0,1,0,0,0,0
+AcademyHealth ,NA,NA,"trainee, undergraduate OR graduate",75,12,0,,495,1,4,1,convention center,1,0,0.5,0,0,0,0,1,1,1,1,0,1,0,1,0,0,0,0
+Acoustical Society of America,NA,NA,affiliate,150,12,0,,500,1,6,0.5,hotel,1,0,1,1,0.5,1,1,1,0.5,0,1,1,1,0,0,0,0,1,0
+Acoustical Society of America,NA,NA,emerging nations,50,12,0,,795,0,6,0.5,hotel,1,0,1,0,0.5,0.5,1,1,0.5,0,1,1,1,0,0,0,0,0,0
+Acoustical Society of America,NA,NA,regular,200,12,0,,795,1,6,0.5,hotel,1,0,1,1,0.5,1,1,1,1,1,1,1,1,0,0,0,0,1,0
+Acoustical Society of America,NA,NA,retired,0,12,0,,400,1,6,0.5,hotel,1,0,0.5,0,0.5,1,1,1,0.5,0,1,1,1,0,0,0,0,1,0
+Acoustical Society of America,NA,NA,"trainee, graduate",50,12,0,,200,1,6,0.5,hotel,1,0,1,0,0.5,1,1,1,0.5,0,1,1,1,0,0,0,0,1,0
+Acoustical Society of America,NA,NA,"trainee, undergraduate",50,12,0,,200,1,6,0.5,hotel,1,0,1,0,0.5,1,1,1,0.5,0,1,1,1,0,0,0,0,1,0
+Agricultural & Applied Economics Association,NA,NA,early career,50,12,0,,560,1,3,0,hotel,1,0,1,0,1,1,1,1,1,1,1,0,1,1,0,0,0,0,0
+Agricultural & Applied Economics Association,NA,NA,emerging nations,25,12,0,,140,1,3,0,hotel,1,0,1,0,1,1,1,1,1,1,1,0,1,1,0,0,0,0,0
+Agricultural & Applied Economics Association,NA,NA,non-member,0,12,0,,720,0,3,0,hotel,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Agricultural & Applied Economics Association,3000,1,regular,90,12,0,,560,1,3,0,hotel,1,0,1,0,1,1,1,1,1,1,1,0,1,1,0,0,0,0,0
+Agricultural & Applied Economics Association,NA,NA,retired,50,12,0,,450,1,3,0,hotel,1,0,1,0,1,1,1,1,1,1,1,0,1,1,0,0,0,0,0
+Agricultural & Applied Economics Association,NA,NA,"trainee, undergraduate OR graduate",25,12,0,,140,1,3,0,hotel,1,0,1,0,1,1,1,1,1,1,1,0,1,1,0,0,0,0,0
+American Alpine Club,NA,NA,non-member,0,12,0,,275,0,3,1,convention center,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+American Alpine Club,NA,NA,regular,500,12,0,,225,1,3,1,convention center,0,0,0,0,1,1,0,1,1,1,1,0,0,0,0,0,1,1,0
+American Anthropological Association,NA,NA,affiliate,125,12,0,,385,1,5,0,hotel,0,0,1,0,1,0,1,1,1,0,1,1,1,1,1,0,1,1,0
+American Anthropological Association,NA,NA,emerging nations,39,12,0,,175,1,5,0,hotel,0,0,1,0,1,0,1,1,1,1,1,1,1,1,1,0,1,1,0
+American Anthropological Association,NA,NA,non-member,0,12,0,,675,0,5,0,hotel,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+American Anthropological Association,NA,NA,regular,169,12,1,income,385,1,5,0,hotel,0,0,1,0,1,0,1,1,1,1,1,1,1,1,1,0,1,1,0
+American Anthropological Association,NA,NA,retired,50,12,0,,320,1,5,0,hotel,0,0,1,0,1,0,1,1,1,1,1,1,1,1,1,0,1,1,0
+American Anthropological Association,NA,NA,"trainee, graduate",169,12,1,income,175,1,5,0,hotel,0,0,1,0,1,0,1,1,1,1,1,1,1,1,1,0,1,1,0
+American Anthropological Association,NA,NA,"trainee, undergraduate",35,12,0,,175,1,5,0,hotel,0,0,1,0,1,0,1,1,1,1,1,1,1,1,1,0,1,1,0
+American Association for Dental Research,NA,NA,affiliate,180,12,0,,980,1,4,0,convention center,1,0,1,0.5,0,0,1,1,1,1,1,1,1,0,0,0,0,0,0
+American Association for Dental Research,NA,NA,non-member,0,12,0,,1652,0,4,0,convention center,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+American Association for Dental Research,NA,NA,regular,225,12,1,country of residence,980,1,4,0,convention center,1,0,1,0.5,0,0,1,1,1,1,1,1,1,0,0,0,0,0,0
+American Association for Dental Research,NA,NA,"trainee, undergraduate OR graduate",79,12,0,,490,1,4,0,convention center,1,0,1,0.5,0,0,1,1,1,0,1,1,1,0,0,0,0,0,0
+American Association of Anatomy,NA,NA,affiliate,55,12,0,,600,1,4,1,convention center,1,0,0.5,0,0,0,1,1,1,0,1,1,1,1,1,1,0,0,0
+American Association of Anatomy,NA,NA,non-member,0,12,0,,800,0,4,1,convention center,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+American Association of Anatomy,2500,1,regular,190,12,0,,600,1,4,1,convention center,1,0,1,0,1,0,1,1,1,1,1,1,1,1,1,0,0,0,0
+American Association of Anatomy,NA,NA,"trainee, postgraduate",50,12,0,,375,1,4,1,convention center,1,0,1,0,0,0,1,1,1,1,1,1,1,1,1,0,0,0,0
+American Association of Anatomy,NA,NA,"trainee, undergraduate OR graduate",35,12,0,,175,1,4,1,convention center,1,0,1,0,0,0,1,1,1,1,1,1,1,1,1,0,0,0,0
+American Association of Biological Anthropologists ,NA,NA,early career,105,12,0,,285,1,4,0.5,convention center,1,0,1,0,1,0,0,0,1,1,1,1,1,0,0,0,0,0,0
+American Association of Biological Anthropologists ,NA,NA,emerging nations,40,12,1,career stage,45,1,4,0.5,convention center,1,0,1,0,1,0,0,0,1,1,1,1,1,0,0,0,0,0,0
+American Association of Biological Anthropologists ,NA,NA,non-member,0,12,0,,580,1,4,0.5,convention center,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+American Association of Biological Anthropologists ,NA,NA,regular,170,12,0,,285,1,4,0.5,convention center,1,0,1,0,1,0,0,0,1,1,1,1,1,0,0,0,0,0,0
+American Association of Biological Anthropologists ,NA,NA,retired,65,12,0,,130,1,4,0.5,convention center,1,0,1,0,1,0,0,0,1,1,1,1,1,0,0,0,0,0,0
+American Association of Biological Anthropologists ,NA,NA,"trainee, undergraduate OR graduate",65,12,0,,110,1,4,0.5,convention center,1,0,1,0,1,0,0,0,0,0,1,1,1,0,0,0,0,0,0
+American Association of Colleges of Pharmacy,NA,NA,affiliate,195,12,0,,875,0,3,0,hotel,1,1,1,0,0,1,0,1,0,0,1,1,0,1,1,0,0,0,0
+American Association of Colleges of Pharmacy,NA,NA,non-member,0,12,0,,875,0,3,0,hotel,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+American Association of Colleges of Pharmacy,NA,NA,regular,195,12,1,"career stage, institution",875,0,3,0,hotel,1,1,1,0,0,1,0,1,1,1,1,1,0,1,1,0,0,0,0
+American Association of Colleges of Pharmacy,NA,NA,retired,0,12,0,,875,0,3,0,hotel,1,1,1,0,0,1,0,1,1,1,1,1,0,1,1,0,0,0,0
+American Association of Colleges of Pharmacy,NA,NA,"trainee, undergraduate OR graduate OR postgraduate",15,12,0,,225,0,3,0,hotel,1,1,1,0,0,1,0,1,0,0,1,1,0,1,1,0,0,0,0
+American Association of Petroleum Geologists ,NA,NA,affiliate,125,12,1,income,1025,1,4,0.5,convention center,1,1,1,1,0,0,1,1,0,0,0,1,1,0,0,0,1,1,1
+American Association of Petroleum Geologists ,NA,NA,non-member,0,12,0,,1250,0,4,0.5,convention center,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+American Association of Petroleum Geologists ,NA,NA,regular,125,12,1,income,1025,1,4,0.5,convention center,1,1,1,1,0,0,1,1,1,1,0,1,1,0,0,0,1,1,1
+American Association of Petroleum Geologists ,NA,NA,"trainee, undergraduate",10,12,1,income,315,1,4,0.5,convention center,1,1,1,0,0,0,1,1,0,0,0,1,1,0,0,0,1,1,1
+American Association of Pharmaceutical Scientists,NA,NA,non-member,0,12,0,,1750,0,4,0,convention center,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+American Association of Pharmaceutical Scientists,NA,NA,regular,210,12,0,,1350,1,4,0,convention center,1,1,1,0,0.5,1,1,0,1,1,0,1,0,1,1,0,0,0,0
+American Association of Pharmaceutical Scientists,NA,NA,retired,0,indefinite,0,,1350,1,4,0,convention center,1,1,1,0,0.5,1,1,0,1,1,0,1,0,1,1,0,0,0,0
+American Association of Pharmaceutical Scientists,NA,NA,retired,70,12,0,,1350,1,4,0,convention center,1,1,1,0,0.5,1,1,0,1,1,0,1,0,1,1,0,0,0,0
+American Association of Pharmaceutical Scientists,NA,NA,"trainee, graduate",50,12,0,,285,1,4,0,convention center,1,1,1,0,0.5,1,1,0,0,1,0,1,0,1,1,0,0,0,0
+American Association of Pharmaceutical Scientists,NA,NA,"trainee, postgraduate",50,12,0,,285,1,4,0,convention center,1,1,1,0,0.5,1,1,0,0,1,0,1,0,1,1,0,0,0,0
+American Association of Physicists in Medicine,NA,NA,affiliate,51,12,1,country of residence,1075,1,4,0.5,convention center,1,1,1,0,0,1,0,1,0,0,1,1,1,1,1,0,1,0,0
+American Association of Physicists in Medicine,NA,NA,early career,204,12,1,country of residence,415,1,4,0.5,convention center,1,1,1,0,0,1,0,1,0,0,1,1,1,1,1,1,1,0,0
+American Association of Physicists in Medicine,NA,NA,non-member,0,12,0,,1650,0,4,0.5,convention center,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+American Association of Physicists in Medicine,NA,NA,regular,510,12,0,,825,1,4,0.5,convention center,1,1,1,0,0,1,0,1,1,1,1,1,1,1,1,1,1,1,0
+American Association of Physicists in Medicine,NA,NA,retired,0,12,0,,415,1,4,0.5,convention center,1,1,1,0,0,1,0,1,1,1,1,1,1,1,1,1,1,1,0
+American Association of Physicists in Medicine,NA,NA,"trainee, undergraduate OR graduate",51,12,1,country of residence,220,1,4,0.5,convention center,1,1,1,0,0,1,0,1,0,0,1,1,1,1,1,1,1,0,0
+American Association of Physics Teachers,NA,NA,K-12 educator,153,12,1,career stage,702,1,5,0,hotel,1,0,1,0.5,0,0,1,0,1,1,1,1,0,0,0,0,1,1,0
+American Association of Physics Teachers,NA,NA,non-member,0,12,0,,988,0,5,0,hotel,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+American Association of Physics Teachers,NA,NA,regular,212,12,1,career stage,702,1,5,0,hotel,1,0,1,0.5,0,0,1,0,1,1,1,1,0,0,0,0,1,1,0
+American Association of Physics Teachers,NA,NA,"trainee, undergraduate OR graduate",53,12,0,,125,1,5,0,hotel,1,0,1,0.5,0,0,1,0,1,1,1,1,0,0,0,0,1,1,0
+American Astronautical Society,NA,NA,fellow,135,12,0,,750,1,3,0.5,convention center,1,1,1,0,0,1,0.5,0,0,0,0,0,0,0,0,0,0,1,0
+American Astronautical Society,NA,NA,K-12 educator,45,12,0,,750,1,3,0.5,convention center,1,1,1,0,0,1,0.5,0,0,0,0,0,0,0,0,0,0,1,0
+American Astronautical Society,NA,NA,non-member,0,12,0,,925,0,3,0.5,convention center,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+American Astronautical Society,NA,NA,regular,100,12,0,,750,1,3,0.5,convention center,1,1,1,0,0,1,0.5,0,0,0,0,0,0,0,0,0,0,1,0
+American Astronautical Society,NA,NA,retired,50,12,0,,750,1,3,0.5,convention center,1,1,1,0,0,1,0.5,0,0,0,0,0,0,0,0,0,0,1,0
+American Astronautical Society,NA,NA,"trainee, undergraduate OR graduate",45,12,0,,150,1,3,0.5,convention center,1,1,1,0,0,1,0.5,0,0,0,0,0,0,0,0,0,0,1,0
+American Astronomical Society,NA,NA,affiliate,56,12,1,hardship,358,1,6,0,convention center,0,0,0,0,0,0.5,0.5,1,0,0,0,1,1,0,0,0,1,0,0
+American Astronomical Society,NA,NA,affiliate,94,12,1,hardship,327,1,6,0,convention center,0,0,0,0,0,0.5,0.5,1,0,0,0,1,1,0,0,0,1,0,0
+American Astronomical Society,NA,NA,affiliate,111,12,1,hardship,344,1,6,0,convention center,0,0,0,0,0,0.5,0.5,1,0,0,0,1,1,0,0,0,1,0,0
+American Astronomical Society,NA,NA,affiliate,126,12,1,hardship,850,1,6,0,convention center,0,0,0,0,0.5,0.5,0.5,1,0,1,0,1,1,0,0,0,1,0,0
+American Astronomical Society,NA,NA,non-member,0,12,0,,1457,0,6,0,convention center,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+American Astronomical Society,NA,NA,regular,210,12,1,hardship,850,1,6,0,convention center,0,0,0,0,0.5,1,0.5,1,1,1,0,1,1,0,0,0,1,1,0
+American Astronomical Society,NA,NA,retired,105,12,1,hardship,241,1,6,0,convention center,0,0,0,0,0.5,1,0.5,1,1,1,0,1,1,0,0,0,1,1,0
+American Astronomical Society,NA,NA,"trainee, graduate",73,12,1,hardship,430,1,6,0,convention center,0,0,0,0,0.5,0.5,0,1,0,1,1,0,1,0,0,0,1,1,0
+American Astronomical Society,NA,NA,"trainee, undergraduate",42,12,1,hardship,395,1,6,0,convention center,0,0,0,0,0,0.5,0,1,0,1,1,0,1,0,0,0,1,1,0
+American Chemical Society,NA,NA,early career,80,12,0,,295,1,5,0.5,convention center,1,1,0.5,0,1,1,1,1,1,1,1,0,1,0,0,0,1,1,1
+American Chemical Society,NA,NA,non-member,0,12,0,,1049,0,5,0.5,convention center,0,0,0,0,0,0,0,1,0,0,0,0,0.5,0,0,0,0,0,0
+American Chemical Society,NA,NA,regular,160,12,0,,649,1,5,0.5,convention center,1,1,0.5,0,1,1,1,1,1,1,1,0,1,0,0,0,1,1,1
+American Chemical Society,NA,NA,retired,0,12,0,,449,1,5,0.5,convention center,1,1,0.5,0,1,1,1,1,1,1,1,0,1,0,0,0,1,1,1
+American Chemical Society,NA,NA,retired,80,12,0,,449,1,5,0.5,convention center,1,1,0.5,0,1,1,1,1,1,1,1,0,1,0,0,0,1,1,1
+American Chemical Society,NA,NA,"trainee, graduate",55,12,0,,295,1,5,0.5,convention center,1,1,0.5,0,1,1,1,1,1,1,1,0,1,0,0,0,1,1,1
+American Chemical Society,NA,NA,"trainee, undergraduate",25,12,0,,175,1,5,0.5,convention center,1,1,0.5,0,1,1,1,1,0,1,1,0,1,0,0,0,1,1,1
+American Dairy Science Association,NA,NA,early career,55,12,0,,745,1,5,0.5,convention center,1,1,1,0,1,1,1,0,0,0,1,1,0,0,0,0,0,0,0
+American Dairy Science Association,NA,NA,non-member,0,12,0,,895,0,5,0.5,convention center,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+American Dairy Science Association,3000,1,regular,110,12,0,,745,1,5,0.5,convention center,1,1,1,0,1,1,1,0,0,0,1,1,0,0,0,0,0,0,0
+American Dairy Science Association,NA,NA,"trainee, graduate",10,12,0,,225,1,5,0.5,convention center,1,1,1,0,0,1,0,0,0,0,1,0,1,1,1,0,0,0,0
+American Dairy Science Association,NA,NA,"trainee, postgraduate",55,12,0,,275,1,5,0.5,convention center,1,1,1,0,1,1,1,0,0,0,1,1,0,0,0,0,0,0,0
+American Dairy Science Association,NA,NA,"trainee, undergraduate",5,12,0,,0,1,5,0.5,convention center,1,1,1,0,0,1,0,0,0,0,1,0,1,1,1,0,0,0,0
+American Dental Education Association,NA,NA,non-member,0,12,0,,1125,0,5,0.5,convention center,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+American Dental Education Association,NA,NA,regular,0,12,0,,925,1,5,0.5,convention center,1,1,1,0,0,1,1,1,0,0,1,1,1,1,1,0,0,0,0
+American Dental Education Association,NA,NA,"trainee, graduate",0,12,1,institution,299,1,5,0.5,convention center,1,1,1,0,0,1,1,1,0,0,1,1,1,1,1,0,0,0,0
+American Economic Association ,NA,NA,emerging nations,25,12,0,,290,0,3,0.5,hotel,1,0,1,0,1,0,1,0,1,1,1,0,1,1,1,0,0,0,0
+American Economic Association ,NA,NA,K-12 educator,0,12,0,,290,0,3,0.5,hotel,1,0,1,0,1,0,1,0,1,1,1,0,1,1,1,0,0,0,0
+American Economic Association ,NA,NA,regular,75,12,1,income,290,0,3,0.5,hotel,1,0,1,0,1,0,1,0,1,1,1,0,1,1,1,0,0,0,0
+American Economic Association ,NA,NA,"trainee, undergraduate OR graduate",25,12,0,,290,0,3,0.5,hotel,1,0,1,0,1,0,1,0,1,1,1,0,1,1,1,0,0,0,0
+American Educational Research Association,NA,NA,affiliate,45,12,1,hardship,195,1,5,0,convention center,1,0,1,0.5,0,0.5,1,1,1,0,1,0,1,0,1,0,1,1,0
+American Educational Research Association,NA,NA,affiliate,90,12,1,hardship,415,1,5,0,convention center,1,0,1,0.5,0,0.5,1,1,1,0,1,0,1,0,1,0,1,1,0
+American Educational Research Association,NA,NA,affiliate,200,12,1,hardship,415,1,5,0,convention center,1,0,1,0.5,0,0.5,1,1,1,0,1,0,1,0,1,0,1,1,0
+American Educational Research Association,NA,NA,affiliate,250,12,1,hardship,415,1,5,0,convention center,1,0,1,0.5,0,0.5,1,1,1,0,1,0,1,0,1,0,1,1,0
+American Educational Research Association,NA,NA,early career,150,12,1,hardship,415,1,5,0,convention center,1,0,1,0.5,0,0.5,1,1,1,1,1,0,1,0,1,0,1,1,0
+American Educational Research Association,NA,NA,non-member,0,12,0,,690,0,5,0,convention center,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+American Educational Research Association,24000,1,regular,250,12,1,hardship,415,1,5,0,convention center,1,0,1,0.5,0,0.5,1,1,1,1,1,0,1,0,1,0,1,1,0
+American Educational Research Association,NA,NA,retired,150,12,1,hardship,415,1,5,0,convention center,1,0,1,0.5,0,0.5,1,1,1,1,1,0,1,0,1,0,1,1,0
+American Educational Research Association,NA,NA,"trainee, graduate",75,12,1,hardship,195,1,5,0,convention center,1,0,1,0.5,0,0.5,1,1,1,1,1,0,1,1,1,0,1,1,0
+American Fisheries Society ,NA,NA,early career,55,12,0,,660,1,5,1,hotel,1,0,1,0,1,1,0,1,1,1,1,1,1,0,1,0,0,0,0
+American Fisheries Society ,NA,NA,emerging nations,10,12,0,,510,1,5,1,hotel,1,0,1,0,1,1,0,1,1,1,1,1,1,0,1,1,0,0,0
+American Fisheries Society ,NA,NA,life,2240,indefinite,0,,830,1,5,1,hotel,1,0,1,0,1,1,0,1,1,1,1,1,1,0,1,0,0,0,0
+American Fisheries Society ,NA,NA,non-member,0,12,0,,1080,0,5,1,hotel,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+American Fisheries Society ,5500,1,regular,115,12,0,,830,1,5,1,hotel,1,0,1,0,1,1,0,1,1,1,1,1,1,0,1,0,0,0,0
+American Fisheries Society ,NA,NA,retired,55,12,0,,558,1,5,1,hotel,1,0,1,0,1,1,0,1,1,1,1,1,1,0,1,0,0,0,0
+American Fisheries Society ,NA,NA,"trainee, undergraduate OR graduate",30,12,0,,558,1,5,1,hotel,1,0,1,0,1,1,0,1,1,1,1,1,1,0,1,0,0,0,0
+American Geographical Society,NA,NA,emerging nations,20,12,0,,350,0,2,1,educational institution,1,1,0,0,0,1,0,1,0,0,1,0,0,0,0,0,0,0,0
+American Geographical Society,NA,NA,fellow,500,12,0,,350,0,2,1,educational institution,1,1,0,0,0,1,0,1,0,0,1,0,0,0,0,0,0,0,0
+American Geographical Society,NA,NA,K-12 educator,55,12,0,,350,0,2,1,educational institution,1,1,0,0,0,1,0,1,0,0,1,0,0,0,0,0,0,0,0
+American Geographical Society,NA,NA,non-member,0,12,0,,475,0,2,1,educational institution,1,1,0,0,0,1,0,1,0,0,1,0,0,0,0,0,0,0,0
+American Geographical Society,NA,NA,regular,100,12,0,,350,0,2,1,educational institution,1,1,0,0,0,1,0,1,0,0,1,0,0,0,0,0,0,0,0
+American Geographical Society,NA,NA,retired,55,12,0,,275,0,2,1,educational institution,1,1,0,0,0,1,0,1,0,0,1,0,0,0,0,0,0,0,0
+American Geographical Society,NA,NA,"trainee, undergraduate OR graduate",55,12,0,,275,0,2,1,educational institution,1,1,0,0,0,1,0,1,0,0,1,0,0,0,0,0,0,0,0
+American Geophysical Union,NA,NA,affiliate,70,12,1,hardship,875,1,5,0.5,convention center,1,1,1,0,0.5,1,1,0,0,0,1,0,1,1,1,0,1,1,0
+American Geophysical Union,NA,NA,life,1125,indefinite,0,,875,1,5,0.5,convention center,1,1,1,0,0.5,1,1,0,1,1,1,0,1,1,1,0,1,1,0
+American Geophysical Union,NA,NA,non-member,0,12,0,,1060,0,5,0.5,convention center,1,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0,0
+American Geophysical Union,NA,NA,regular,70,12,1,hardship,875,1,5,0.5,convention center,1,1,1,0,0.5,1,1,0,1,1,1,0,1,1,1,0,1,1,0
+American Geophysical Union,NA,NA,"trainee, graduate",29,12,1,hardship,500,1,5,0.5,convention center,1,1,1,0,0.5,1,1,0,0,1,1,0,1,1,1,0,1,1,0
+American Geophysical Union,NA,NA,"trainee, undergraduate",29,12,1,hardship,310,1,5,0.5,convention center,1,1,1,0,0.5,1,1,0,0,1,1,0,1,1,1,0,1,1,0
+American Industrial Hygiene Association,NA,NA,early career,120,12,0,,795,1,3,0.5,convention center,1,1,0,0,0,1,0,1,1,1,1,1,1,1,1,0,0,0,0
+American Industrial Hygiene Association,NA,NA,international,56,12,0,,1060,1,3,0.5,convention center,1,1,0,0,0,1,0,1,1,1,1,1,1,1,1,0,0,0,0
+American Industrial Hygiene Association,NA,NA,non-member,0,12,0,,1310,0,3,0.5,convention center,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+American Industrial Hygiene Association,NA,NA,regular,240,12,0,,1060,1,3,0.5,convention center,1,1,0,0,0,1,0,1,1,1,1,1,1,1,1,0,0,0,0
+American Industrial Hygiene Association,NA,NA,retired,120,12,0,,555,1,3,0.5,convention center,1,1,0,0,0,1,0,1,1,1,1,1,1,1,1,0,0,0,0
+American Industrial Hygiene Association,NA,NA,"trainee, undergraduate",32,12,0,,335,1,3,0.5,convention center,1,1,0,0,0,1,0,1,1,1,1,1,1,1,1,0,0,0,0
+American Institute of Aeronautics and Astronautics,NA,NA,affiliate,70,12,0,,1299,1,3,0.5,hotel,1,1,1,0,0.5,1,1,1,0,0,1,1,1,0,1,0.5,0,0,0
+American Institute of Aeronautics and Astronautics,NA,NA,early career,70,12,0,,1299,1,3,0.5,hotel,1,1,1,0,0.5,1,1,1,1,1,1,1,1,1,1,0.5,0,0,0
+American Institute of Aeronautics and Astronautics,NA,NA,K-12 educator,0,12,0,,1299,1,3,0.5,hotel,1,1,1,0,0.5,1,1,1,0,0,1,1,1,1,1,0.5,0,0,0
+American Institute of Aeronautics and Astronautics,NA,NA,non-member,0,12,0,,1599,0,3,0.5,hotel,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+American Institute of Aeronautics and Astronautics,NA,NA,regular,140,12,1,"income, country",1399,1,3,0.5,hotel,1,1,1,0,0.5,1,1,1,1,1,1,1,1,0,1,0.5,0,0,0
+American Institute of Aeronautics and Astronautics,NA,NA,"trainee, undergraduate",33,12,1,country of residence,399,1,3,0.5,hotel,1,1,1,0,0.5,1,1,1,0,0,1,1,1,1,1,0.5,0,0,0
+American Institute of Chemical Engineers,NA,NA,affiliate,72,12,0,,829,1,5,0,convention center,1,1,1,1,0.5,1,1,1,0,0,0,1,1,0,1,0,1,1,0
+American Institute of Chemical Engineers,NA,NA,early career,150,12,1,time from graduation,829,1,5,0,convention center,1,1,1,1,0.5,1,1,1,1,1,1,1,1,0,1,0,1,1,0
+American Institute of Chemical Engineers,NA,NA,international,199,12,1,country of residence,829,1,5,0,convention center,1,1,1,1,0.5,1,1,1,1,1,1,1,1,0,1,0,1,1,0
+American Institute of Chemical Engineers,NA,NA,non-member,0,12,0,,1309,0,5,0,convention center,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+American Institute of Chemical Engineers,TBD,1,regular,199,12,1,income,829,1,5,0,convention center,1,1,1,1,0.5,1,1,1,1,1,1,1,1,0,1,0,1,1,0
+American Institute of Chemical Engineers,NA,NA,retired,50,12,0,,105,1,5,0,convention center,1,1,1,1,0.5,1,1,1,1,1,1,1,1,0,1,0,1,1,0
+American Institute of Chemical Engineers,NA,NA,retired,100,12,0,,105,1,5,0,convention center,1,1,1,1,0.5,1,1,1,1,1,1,1,1,0,1,0,1,1,0
+American Institute of Chemical Engineers,NA,NA,"trainee, graduate",50,12,0,,439,1,5,0,convention center,1,1,1,1,0.5,1,1,1,1,1,1,1,1,0,1,0,1,1,0
+American Institute of Chemical Engineers,NA,NA,"trainee, postgraduate",75,12,0,,829,1,5,0,convention center,1,1,1,1,0.5,1,1,1,1,1,1,1,1,0,1,0,1,1,0
+American Institute of Chemical Engineers,NA,NA,"trainee, undergraduate",0,12,0,,185,1,5,0,convention center,1,1,1,1,0.5,1,1,1,1,1,1,1,1,0,1,0,1,1,0
+American Library Association,NA,NA,affiliate,70,12,0,,335,1,5,0,convention center,1,0,0,0,0,1,0,0,1,1,1,0,1,0,0,0,1,0,0
+American Library Association,NA,NA,non-member,0,12,0,,755,0,5,0,convention center,1,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0
+American Library Association,NA,NA,regular,125,12,1,income,545,1,5,0,convention center,1,0,0,0,0,1,0,0,1,1,1,0,1,0,0,0,1,0,0
+American Library Association,NA,NA,"trainee, graduate",40,12,0,,335,1,5,0,convention center,1,0,0,0,0,1,0,0,1,1,1,0,1,0,0,0,1,0,0
+American Mathematical Society,NA,NA,emerging nations,20,12,0,,115,1,4,0.5,convention center,1,1,0.5,0.5,0.5,1,0.5,1,1,1,1,1,0,0,0,1,0,0,0
+American Mathematical Society,NA,NA,life,2260,indefinite,1,age,575,1,4,0.5,convention center,1,1,1,1,0.5,1,1,1,1,1,1,1,0,0,0,1,0,0,0
+American Mathematical Society,NA,NA,non-member,0,12,0,,875,0,4,0.5,convention center,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+American Mathematical Society,NA,NA,regular,170,12,1,income,575,1,4,0.5,convention center,1,1,1,1,0.5,1,1,1,1,1,1,1,0,0,0,1,0,0,0
+American Mathematical Society,NA,NA,retired,85,12,0,,115,1,4,0.5,convention center,1,1,1,1,0.5,1,1,1,1,1,1,1,0,0,0,1,0,0,0
+American Mathematical Society,NA,NA,"trainee, high school OR undergraduate OR graduate",35,12,0,,115,1,4,0.5,convention center,1,1,1,1,0.5,1,1,1,1,1,1,1,0,0,0,1,0,0,0
+American Meteorological Society,NA,NA,affiliate,87,12,0,,850,0,5,0.5,convention center,1,0,0,0,0,1,0,1,0,0,0,1,0,0,0,1,0,0,0
+American Meteorological Society,NA,NA,emerging nations,20,12,0,,700,1,5,0.5,convention center,1,0,1,0,0,1,1,1,1,1,0,1,0,0,0,1,0,0,0
+American Meteorological Society,NA,NA,K-12 educator,69,12,0,,700,1,5,0.5,convention center,1,0,1,0,0,1,1,1,0,0,0,1,0,0,0,1,0,0,0
+American Meteorological Society,NA,NA,non-member,0,12,0,,850,0,5,0.5,convention center,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+American Meteorological Society,NA,NA,regular,203,12,1,income,700,1,5,0.5,convention center,1,0,1,0,0,1,1,1,1,1,0,1,1,0,1,1,0,0,0
+American Meteorological Society,NA,NA,retired,0,12,0,,235,1,5,0.5,convention center,1,0,1,0,0,1,1,1,1,1,0,1,0,0,0,1,0,0,0
+American Meteorological Society,NA,NA,"trainee, graduate",20,12,0,,205,1,5,0.5,convention center,1,0,1,0,0,1,1,1,1,1,1,1,1,0,1,1,0,0,0
+American Meteorological Society,NA,NA,"trainee, undergraduate",20,12,0,,205,1,5,0.5,convention center,1,0,1,0,0,1,1,1,1,1,1,1,1,0,1,1,0,0,0
+American Nuclear Society,NA,NA,early career,140,12,0,,1195,1,4,0.5,hotel,1,1,1,0,0,1,1,1,1,1,1,1,1,1,1,0,1,0,0
+American Nuclear Society,NA,NA,life,3150,indefinite,1,age,1295,1,4,0.5,hotel,1,1,1,0,0,1,1,1,1,1,0,1,1,1,1,0,1,0,0
+American Nuclear Society,NA,NA,non-member,0,12,0,,1595,0,4,0.5,hotel,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+American Nuclear Society,NA,NA,regular,195,12,0,,1295,1,4,0.5,hotel,1,1,1,0,0,1,1,1,1,1,0,1,1,1,1,0,1,0,0
+American Nuclear Society,NA,NA,retired,140,12,0,,895,1,4,0.5,hotel,1,1,1,0,0,1,1,1,1,1,0,1,1,1,1,0,1,0,0
+American Nuclear Society,NA,NA,"trainee, undergraduate OR graduate",35,12,0,,795,1,4,0.5,hotel,1,1,1,0,0,1,1,1,1,1,1,1,1,1,1,0,1,0,0
+American Oil Chemists‚Äô Society,NA,NA,early career,260,12,0,,800,1,4,1,convention center,1,0,1,0,0,1,0,1,0,0,1,1,0,0,0,0,0,0,1
+American Oil Chemists‚Äô Society,NA,NA,non-member,0,12,0,,1250,0,4,1,convention center,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+American Oil Chemists‚Äô Society,NA,NA,regular,260,12,0,,950,1,4,1,convention center,1,0,1,0,0,1,0,1,0,0,1,1,0,0,0,0,0,0,1
+American Oil Chemists‚Äô Society,NA,NA,retired,0,12,0,,950,1,4,1,convention center,1,0,1,0,0,1,0,1,0,0,0,1,0,0,0,0,0,0,0
+American Oil Chemists‚Äô Society,NA,NA,retired,130,12,0,,275,1,4,1,convention center,1,0,1,0,0,1,0,1,0,0,0,1,0,0,0,0,0,0,0
+American Oil Chemists‚Äô Society,NA,NA,"trainee, undergraduate OR graduate",25,12,0,,250,1,4,1,convention center,1,0,0,0,0,1,0,1,0,0,1,1,0,1,0,0,0,0,1
+American Ornithological Society,NA,NA,early career,55,12,1,country of residence,575,1,5,0.5,hotel,1,0,1,0,1,1,1,1,1,1,1,0,0,0,0,0,1,0,0
+American Ornithological Society,NA,NA,life,2880,indefinite,1,country of residence,700,1,5,0.5,hotel,1,0,1,0,1,1,1,1,1,1,1,0,0,0,0,0,1,0,0
+American Ornithological Society,NA,NA,non-member,0,12,0,,850,0,5,0.5,hotel,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+American Ornithological Society,3000,1,regular,90,12,1,country of residence,700,1,5,0.5,hotel,1,0,1,0,1,1,1,1,1,1,1,0,0,0,0,0,1,0,0
+American Ornithological Society,NA,NA,retired,32,12,1,country of residence,575,1,5,0.5,hotel,1,0,1,0,1,1,1,1,1,1,1,0,0,0,0,0,1,0,0
+American Ornithological Society,NA,NA,"trainee, undergraduate OR graduate",25,12,1,country of residence,430,1,5,0.5,hotel,1,0,1,0,1,1,1,1,1,1,1,0,0,0,0,0,1,0,0
+American Philosophical Association,NA,NA,affiliate,100,12,0,,225,1,4,0,hotel,1,0,1,0,1,1,1,1,1,1,1,0,0,0,0,0,0,0,0
+American Philosophical Association,NA,NA,K-12 educator,50,12,0,,115,1,4,0,hotel,1,0,1,0,1,1,1,1,1,1,1,0,0,0,0,0,0,0,0
+American Philosophical Association,NA,NA,non-member,0,12,0,,350,0,4,0,hotel,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+American Philosophical Association,NA,NA,regular,269,12,1,"income, hardship",225,1,4,0,hotel,1,0,1,0,1,1,1,1,1,1,1,0,0,0,0,0,0,0,0
+American Philosophical Association,NA,NA,"trainee, graduate",40,12,0,,115,1,4,0,hotel,1,0,1,0,1,1,1,1,1,1,1,0,0,0,0,0,0,0,0
+American Philosophical Association,NA,NA,"trainee, undergraduate",30,12,0,,115,1,4,0,hotel,1,0,1,0,1,1,1,1,1,1,1,0,0,0,0,0,0,0,0
+American Physical Society,NA,NA,early career,79,12,0,,510,1,6,0,convention center,1,0,1,1,0.5,1,1,1,1,1,1,1,0,1,1,0.5,0,1,0
+American Physical Society,NA,NA,emerging nations,0,12,0,,112,1,6,0,convention center,1,0,1,1,0.5,1,1,1,1,1,1,1,0,1,1,0.5,0,1,0
+American Physical Society,NA,NA,life,2835,indefinite,1,age,809,1,6,0,convention center,1,0,1,1,0.5,1,1,1,1,1,1,1,0,1,1,0.5,0,1,0
+American Physical Society,NA,NA,non-member,0,12,0,,1120,0,6,0,convention center,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+American Physical Society,NA,NA,regular,189,12,1,hardship,809,1,6,0,convention center,1,0,1,1,0.5,1,1,1,1,1,1,1,0,1,1,0.5,0,1,0
+American Physical Society,NA,NA,retired,99,12,0,,350,1,6,0,convention center,1,0,1,1,0.5,1,1,1,1,1,1,1,0,1,1,0.5,0,1,0
+American Physical Society,NA,NA,"trainee, graduate",39,12,0,,350,1,6,0.5,convention center,1,0,1,1,0.5,1,1,1,1,1,1,1,0,1,1,0.5,0,1,0
+American Physical Society,NA,NA,"trainee, undergraduate",25,12,0,,175,1,6,0.5,convention center,1,0,1,1,0.5,1,1,1,1,1,1,1,0,1,1,0.5,0,1,0
+American Physician Scientists Association,NA,NA,early career,35,12,1,hardship,235,1,3,0.5,hotel,1,1,0,0,0,0,0,0,1,1,1,0,0,1,1,0,1,0,0
+American Physician Scientists Association,NA,NA,life,1000,indefinite,0,,235,1,3,0.5,hotel,1,1,0,0,0,0,0,0,1,1,1,0,0,0,1,0,1,0,0
+American Physician Scientists Association,NA,NA,non-member,0,12,0,,405,0,3,0.5,hotel,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+American Physician Scientists Association,NA,NA,regular,35,12,1,hardship,235,1,3,0.5,hotel,1,1,0,0,0,0,0,0,1,1,1,0,0,0,1,0,1,0,0
+American Physician Scientists Association,NA,NA,retired,130,12,1,age,235,1,3,0.5,hotel,1,1,0,0,0,0,0,0,1,1,1,0,0,0,1,0,1,0,0
+American Physician Scientists Association,NA,NA,"trainee, undergraduate",20,12,1,hardship,235,1,3,0.5,hotel,1,1,0,0,0,0,0,0,1,1,1,0,0,1,1,0,1,0,0
+American Physiological Society,NA,NA,non-member,0,12,0,,935,0,4,0,convention center,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+American Physiological Society,7500,1,regular,220,12,1,"hardship, country of residence",735,1,4,0,convention center,1,1,1,0,0.5,1,1,0,1,1,1,1,1,0,1,0,0,0,0
+American Physiological Society,NA,NA,retired,0,12,0,,325,1,4,0,convention center,1,1,1,0,0.5,1,1,0,1,1,1,1,1,0,1,0,0,0,0
+American Physiological Society,NA,NA,"trainee, postgraduate",50,12,1,"hardship, country of residence",535,1,4,0,convention center,1,1,1,0,0.5,1,1,0,1,1,1,1,1,0,0,0,0,0,0
+American Physiological Society,NA,NA,"trainee, undergraduate OR graduate",20,12,1,"hardship, country of residence",250,1,4,0,convention center,1,1,1,0,0,1,1,0,0,1,1,1,1,0,0,0,0,0,0
+American Phytopathological Society,NA,NA,early career,68,12,0,,839,1,4,0,convention center,1,1,1,0.5,0.5,1,0.5,1,1,1,1,1,1,0,0,0,0,0,0
+American Phytopathological Society,NA,NA,emerging nations,100,12,0,,939,1,4,0,convention center,1,1,1,0.5,0.5,1,0.5,1,1,1,1,1,1,0,0,0,0,0,0
+American Phytopathological Society,NA,NA,non-member,0,12,0,,1139,0,4,0,convention center,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+American Phytopathological Society,NA,NA,regular,105,12,0,,939,1,4,0,convention center,1,1,1,0.5,0.5,1,0.5,1,1,1,1,1,1,0,0,0,0,0,0
+American Phytopathological Society,NA,NA,retired,0,12,0,,719,1,4,0,convention center,1,1,1,0.5,0.5,1,0.5,1,1,1,1,1,1,0,0,0,0,0,0
+American Phytopathological Society,NA,NA,"trainee, graduate",42,12,0,,719,1,4,0,convention center,1,1,1,0.5,0.5,1,0.5,1,1,1,1,1,1,0,0,0,0,0,0
+American Phytopathological Society,NA,NA,"trainee, undergraduate",0,12,0,,319,1,4,0,convention center,1,1,1,0.5,0.5,1,0.5,1,1,1,1,1,1,0,0,0,0,0,0
+American Political Science Association,NA,NA,affiliate,82,12,0,,357,1,4,0,convention center,1,0,1,0,0,1,0,1,1,1,1,1,1,1,0,0,1,0,0
+American Political Science Association,NA,NA,emerging nations,45,12,1,income,194,1,4,0,convention center,1,0,1,0,0,1,0,1,1,1,1,1,1,1,0,0,1,0,0
+American Political Science Association,NA,NA,life,4000,indefinite,1,income,357,1,4,0,convention center,1,0,1,0,0,1,0,1,1,1,1,1,1,1,0,0,1,0,0
+American Political Science Association,NA,NA,non-member,0,12,0,,594,0,4,0,convention center,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+American Political Science Association,NA,NA,regular,206,12,1,income,357,1,4,0,convention center,1,0,1,0,0,1,0,1,1,1,1,1,1,1,0,0,1,0,0
+American Political Science Association,NA,NA,retired,66,12,1,income,357,1,4,0,convention center,1,0,1,0,0,1,0,1,1,1,1,1,1,1,0,0,1,0,0
+American Political Science Association,NA,NA,"trainee, undergraduate OR graduate",52,12,1,income,194,1,4,0,convention center,1,0,1,0,0,1,0,1,1,1,1,1,1,1,0,0,1,0,0
+American Psychiatric Association,NA,NA,early career,117,12,0,,234,1,5,0,convention center,1,1,1,0,0,1,1,1,1,1,1,1,1,1,1,0,1,1,0
+American Psychiatric Association,NA,NA,international,201,12,1,country of residence,688,1,5,0,convention center,1,1,1,0,0,1,1,0,1,1,0,1,1,0,1,0,1,1,0
+American Psychiatric Association,NA,NA,non-member,0,12,0,,1375,0,5,0,convention center,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+American Psychiatric Association,NA,NA,regular,384,12,1,career stage,688,1,5,0,convention center,1,1,1,0,0,1,1,1,1,1,1,1,1,0,1,0,1,1,0
+American Psychiatric Association,NA,NA,retired,211,12,1,career stage,688,1,5,0,convention center,1,1,1,0,0,1,1,1,1,1,1,1,1,0,1,0,1,1,0
+American Psychiatric Association,NA,NA,"trainee, graduate",0,12,0,,99,1,5,0,convention center,0,0,1,0,0,1,0.5,0,1,1,1,1,1,1,1,0,1,1,0
+American Psychoanalytic Association,NA,NA,affiliate,30,12,0,,50,1,2,0,online,0,0,0.5,0,0,1,0.5,0,0,0,0,0,0,0,0,0,0,0,0
+American Psychoanalytic Association,NA,NA,affiliate,300,12,0,,50,1,2,0,online,0,0,0.5,0,0,1,0.5,0,0,0,0,0,0,0,0,0,0,0,0
+American Psychoanalytic Association,NA,NA,non-member,0,12,0,,175,0,2,0,online,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+American Psychoanalytic Association,NA,NA,regular,320,12,1,"income, career stage",150,1,2,0,online,0,0,0.5,0,0,0,0.5,0,1,1,0,1,0,0,0,0.5,1,1,0
+American Psychoanalytic Association,NA,NA,"trainee, graduate",100,12,1,"income, time from graduation",50,1,2,0,online,0,0,0.5,0,0,1,0.5,0,0,0,1,0,0,0,0,0,0,0,0
+American Psychological Association,NA,NA,community college educator,50,12,0,,225,1,3,0.5,convention center,1,1,1,0,0,1,1,1,1,1,1,1,1,0,1,1,1,1,0
+American Psychological Association,NA,NA,high school student,35,12,0,,225,1,3,0.5,convention center,1,1,1,0,0,1,1,1,1,1,1,1,1,0,1,1,1,1,0
+American Psychological Association,NA,NA,international,50,12,1,country of residence,515,1,3,0.5,convention center,1,1,1,0,0,1,1,1,1,1,1,1,1,0,1,0.5,1,1,0
+American Psychological Association,NA,NA,K-12 educator,50,12,0,,225,1,3,0.5,convention center,1,1,1,0,0,1,1,1,1,1,1,1,1,0,1,1,1,1,0
+American Psychological Association,NA,NA,non-member,0,12,0,,695,0,3,0.5,convention center,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+American Psychological Association,NA,NA,regular,226,12,1,income,515,1,3,0.5,convention center,1,1,1,0,0,1,1,1,1,1,1,1,1,0,1,0.5,1,1,0
+American Psychological Association,NA,NA,retired,0,12,0,,515,1,3,0.5,convention center,1,1,0.5,0,0,1,0.5,1,1,1,1,1,1,0,1,0.5,1,1,0
+American Psychological Association,NA,NA,"trainee, graduate",67,12,0,,225,1,3,0.5,convention center,1,1,1,0,0,1,1,1,1,1,1,1,1,0,1,1,1,1,0
+American Psychological Association,NA,NA,"trainee, undergraduate",35,12,0,,225,1,3,0.5,convention center,1,1,1,0,0,1,1,1,1,1,1,1,1,0,1,1,1,1,0
+American Public Health Association,NA,NA,early career,140,12,0,,505,1,4,0.5,convention center,1,1,1,0,0,1,0,0,1,1,1,0,0,1,1,0,1,1,1
+American Public Health Association,NA,NA,non-member,0,12,0,,1080,0,4,0.5,convention center,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+American Public Health Association,35000,1,regular,230,12,1,income,750,1,4,0.5,convention center,1,1,1,0,0,1,0,0,1,1,1,0,0,1,1,0,1,1,1
+American Public Health Association,NA,NA,retired,105,12,0,,505,1,4,0.5,convention center,1,1,1,0,0,1,0,0,1,1,1,0,0,1,1,0,1,1,1
+American Public Health Association,NA,NA,"trainee, undergraduate OR graduate",90,12,0,,330,1,4,0.5,convention center,1,1,1,0,0,1,0,0,1,1,1,0,0,1,1,0,1,1,1
+American Society for Engineering Education,NA,NA,K-12 educator,75,12,0,,295,1,4,0.5,convention center,1,1,1,0,0,1,1,0,1,1,1,1,1,0,0,0,0,0,0
+American Society for Engineering Education,NA,NA,non-member,0,12,0,,1245,0,4,0.5,convention center,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+American Society for Engineering Education,NA,NA,regular,150,12,1,country of residence,1045,1,4,0.5,convention center,1,1,1,0,0,1,1,0,1,1,1,1,1,0,0,0,0,0,0
+American Society for Engineering Education,NA,NA,retired,60,12,1,income,215,1,4,0.5,convention center,1,1,1,0,0,1,1,0,1,1,1,1,1,0,0,0,0,0,0
+American Society for Engineering Education,NA,NA,"trainee, graduate",45,12,0,,150,1,4,0.5,convention center,1,1,1,0,0,1,1,0,1,1,1,1,1,0,0,0,0,0,0
+American Society for Horticultural Science,NA,NA,early career,60,36,0,,675,1,5,0,hotel,1,0,1,0,0.5,0,0,1,1,0,1,1,1,1,1,0,0,0,0
+American Society for Horticultural Science,NA,NA,non-member,0,12,0,,895,0,5,0,hotel,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+American Society for Horticultural Science,NA,NA,regular,135,12,0,,675,1,5,0,hotel,1,0,1,0,0.5,0,0,1,1,0,1,1,1,1,1,0,0,0,0
+American Society for Horticultural Science,NA,NA,retired,55,12,0,,395,1,5,0,hotel,1,0,1,0,0.5,0,0,1,1,0,1,1,1,1,1,0,0,0,0
+American Society for Horticultural Science,NA,NA,"trainee, graduate",40,24,0,,525,1,5,0,hotel,1,0,1,0,0.5,0,0,1,0,0,1,1,1,1,1,0,0,0,0
+American Society for Horticultural Science,NA,NA,"trainee, undergraduate",0,48,0,,0,1,5,0,hotel,1,0,1,0,0,0,0,1,0,0,1,1,1,1,1,0,0,0,0
+American Society for Microbiology,NA,NA,affiliate,60,12,0,,1500,0,5,0,convention center,0,0,0,0,0.5,1,1,0,0,0,0,0,1,0,1,0,0,0,0
+American Society for Microbiology,NA,NA,early career,135,12,0,,720,1,5,0,convention center,0.5,0,0.5,0,0.5,1,1,1,0,1,1,0,1,0,1,0,0,0,0
+American Society for Microbiology,NA,NA,emerging nations,0,12,0,,575,1,5,0,convention center,0.5,0,1,0,0.5,1,1,0,0,1,1,0,1,0,1,0,0,0,0
+American Society for Microbiology,NA,NA,non-member,0,12,0,,1500,0,5,0,convention center,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+American Society for Microbiology,30000,1,regular,230,12,0,,1065,1,5,0,convention center,0.5,0,0.5,0,0.5,1,1,1,0,1,1,0,1,0,1,0,0,0,0
+American Society for Microbiology,NA,NA,retired,0,12,0,,575,1,5,0,convention center,0.5,0,0.5,0,0.5,1,1,1,0,1,1,0,1,0,1,0,0,0,0
+American Society for Microbiology,NA,NA,"trainee, postgraduate",65,12,0,,720,1,5,0,convention center,0.5,0,0.5,0,0.5,1,1,1,0,1,1,0,1,0,1,0,0,0,0
+American Society for Microbiology,NA,NA,"trainee, undergraduate OR graduate",35,12,0,,575,1,5,0,convention center,0.5,0,0.5,0,0.5,1,1,1,0,1,1,0,1,0,1,0,0,0,0
+American Society for Pharmacology and Experimental Therapeutics,NA,NA,affiliate,200,12,0,,815,1,4,1,hotel,0,0,1,0,1,1,1,1,0,1,1,1,1,1,1,0,1,0,0
+American Society for Pharmacology and Experimental Therapeutics,NA,NA,early career,40,12,0,,250,1,4,1,hotel,0,0,1,0,1,1,1,1,0,0,1,1,1,1,1,0,1,0,0
+American Society for Pharmacology and Experimental Therapeutics,NA,NA,emerging nations,10,12,1,"career stage, country of residence",125,1,4,1,hotel,0,0,1,0,1,1,1,1,0,0,1,1,1,1,1,0,1,0,0
+American Society for Pharmacology and Experimental Therapeutics,NA,NA,non-member,0,12,0,,1035,0,4,1,hotel,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+American Society for Pharmacology and Experimental Therapeutics,4000,1,regular,200,12,0,,815,1,4,1,hotel,0,0,1,0,1,1,1,1,0,1,1,1,1,1,1,0,1,0,0
+American Society for Pharmacology and Experimental Therapeutics,NA,NA,retired,0,12,0,,815,1,4,1,hotel,0,0,1,0,1,1,1,1,0,1,1,1,1,1,1,0,1,0,0
+American Society for Pharmacology and Experimental Therapeutics,NA,NA,"trainee, graduate",40,12,0,,250,1,4,1,hotel,0,0,1,0,1,1,1,1,0,1,1,1,1,1,1,0,1,0,0
+American Society for Pharmacology and Experimental Therapeutics,NA,NA,"trainee, postgraduate",95,12,0,,625,1,4,1,hotel,0,0,1,0,1,1,1,1,0,1,1,1,1,1,1,0,1,0,0
+American Society for Pharmacology and Experimental Therapeutics,NA,NA,"trainee, undergraduate",10,12,0,,95,1,4,1,hotel,0,0,1,0,1,1,1,1,0,0,1,1,1,1,1,0,1,0,0
+American Society for Photogrammetry and Remote Sensing,NA,NA,non-member,0,12,0,,1050,0,3,1,convention center,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+American Society for Photogrammetry and Remote Sensing,NA,NA,regular,175,12,0,,1050,0,3,1,convention center,1,0,1,0,0.5,0,0,0,0,0,0,0,1,0,1,0,0,0,0
+American Society for Photogrammetry and Remote Sensing,NA,NA,"trainee, undergraduate OR graduate",50,12,0,,1050,0,3,1,convention center,1,0,1,0,0.5,0,0,0,0,0,1,0,1,0,1,0,0,0,0
+American Society for Virology,NA,NA,affiliate,45,12,0,,775,1,4,1,convention center,0,0,0.5,0,1,0,0,0,1,1,1,0,1,0,0,0,0,0,0
+American Society for Virology,NA,NA,emerging nations,0,12,0,,775,1,4,1,convention center,0,0,0.5,0,1,0,0,0,1,1,1,0,1,0,0,0,0,0,0
+American Society for Virology,NA,NA,life,2000,indefinite,0,,775,1,4,1,convention center,0,0,0.5,0,1,0,0,0,1,1,1,0,1,0,0,0,0,0,0
+American Society for Virology,NA,NA,non-member,0,12,0,,975,0,4,1,convention center,0,0,0,0,0,0,0,0,0,0,0,0,0.5,0,0,0,0,0,0
+American Society for Virology,NA,NA,regular,150,12,0,,775,1,4,1,convention center,0,0,0.5,0,1,0,0,0,1,1,1,0,1,0,0,0,0,0,0
+American Society for Virology,NA,NA,retired,0,12,0,,775,1,4,1,convention center,0,0,0.5,0,1,0,0,0,1,1,1,0,1,0,0,0,0,0,0
+American Society for Virology,NA,NA,"trainee, graduate",20,12,0,,600,1,4,1,convention center,0,0,0.5,0,1,0,0,0,1,1,1,0,1,0,0,0,0,0,0
+American Society for Virology,NA,NA,"trainee, undergraduate",20,12,0,,450,1,4,1,convention center,0,0,0.5,0,1,0,0,0,1,1,1,0,1,0,0,0,0,0,0
+American Society of Agricultural and Biological Engineers,NA,NA,emerging nations,60,12,1,country of residence,565,1,4,0.5,hotel,0,0,0.5,1,0,1,0.5,1,0,0,1,1,1,1,1,0,0,1,0
+American Society of Agricultural and Biological Engineers,NA,NA,non-member,0,12,0,,1325,0,4,0.5,hotel,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+American Society of Agricultural and Biological Engineers,NA,NA,regular,190,12,1,age,1055,1,4,0.5,hotel,0,0,0.5,1,0,1,0.5,1,0,0,1,1,1,1,1,0,0,1,0
+American Society of Agricultural and Biological Engineers,NA,NA,retired,0,12,0,,1055,1,4,0.5,hotel,0,0,0.5,1,0,1,0.5,1,0,0,1,1,1,1,1,0,0,1,0
+American Society of Agricultural and Biological Engineers,NA,NA,"trainee, graduate",40,12,0,,470,1,4,0.5,hotel,0,0,0.5,1,0,1,0.5,1,0,0,1,1,1,1,1,0,0,1,0
+American Society of Agricultural and Biological Engineers,NA,NA,"trainee, undergraduate",0,24,0,,380,1,4,0.5,hotel,0,0,0.5,1,0,1,0.5,1,0,0,1,1,1,1,1,0,0,1,0
+American Society of Agronomy,NA,NA,non-member,0,12,0,,1100,0,4,0,convention center,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+American Society of Agronomy,8000,1,regular,145,12,0,,800,1,4,0,convention center,0.5,0,1,0,0.5,0,1,1,1,0,1,1,1,1,1,0.5,0,0,0
+American Society of Agronomy,NA,NA,retired,75,12,0,,430,1,4,0,convention center,0.5,0,1,0,0.5,0,1,1,1,0,1,1,1,1,1,0.5,0,0,0
+American Society of Agronomy,NA,NA,"trainee, graduate",55,12,0,,430,1,4,0,convention center,0.5,0,1,0,0.5,0,1,1,1,0,1,1,1,1,1,0.5,0,0,0
+American Society of Agronomy,NA,NA,"trainee, undergraduate",35,12,0,,155,1,4,0,convention center,0.5,0,1,0,0.5,0,1,1,1,0,1,1,1,1,1,0.5,0,0,0
+American Society of Animal Science,NA,NA,life,3750,indefinite,0,,450,1,5,0,hotel,1,0,1,0,0.5,0,0,1,1,1,1,0,1,0,1,0,0,0,0
+American Society of Animal Science,NA,NA,non-member,0,12,0,,1000,0,5,0,hotel,0,0,0,0,0,0,0,0.5,0,0,0,0,1,0,0,0,0,0,0
+American Society of Animal Science,NA,NA,regular,250,12,1,career stage,700,1,5,0,hotel,1,0,1,0,0.5,0,0,1,1,1,1,0,1,0,1,0,0,0,0
+American Society of Animal Science,NA,NA,"trainee, graduate",50,12,0,,400,1,5,0,hotel,1,0,1,0,0.5,0,0,1,1,1,1,0,1,0,1,0,0,0,0
+American Society of Animal Science,NA,NA,"trainee, postgraduate",100,12,0,,450,1,5,0,hotel,1,0,1,0,0.5,0,0,1,1,1,1,0,1,0,1,0,0,0,0
+American Society of Animal Science,NA,NA,"trainee, undergraduate",10,12,0,,400,1,5,0,hotel,1,0,1,0,0.5,0,0,1,1,1,1,0,1,0,1,0,0,0,0
+American Society of Civil Engineers,NA,NA,early career,133,12,0,,950,1,4,1,convention center,1,1,0.5,0,0,1,1,1,1,1,0,0,1,1,0,0,1,1,1
+American Society of Civil Engineers,NA,NA,emerging nations,90,12,1,country of residence,575,1,4,1,convention center,1,1,0.5,0,0,1,1,1,1,1,0,0,1,1,0,0,1,1,1
+American Society of Civil Engineers,NA,NA,fellow,301,12,0,,950,1,4,1,convention center,1,1,0.5,0,0,1,1,1,1,1,1,0,1,1,0,0,1,1,1
+American Society of Civil Engineers,NA,NA,life,50,indefinite,0,,950,1,4,1,convention center,1,1,0.5,0,0,1,1,1,1,1,0,0,1,1,0,0,1,1,1
+American Society of Civil Engineers,NA,NA,non-member,0,12,0,,1050,0,4,1,convention center,0,0,0,0,0,0,0,0.5,0,0,0,0,1,0,0,0,0,0,0
+American Society of Civil Engineers,NA,NA,regular,266,12,0,,950,1,4,1,convention center,1,1,0.5,0,0,1,1,1,1,1,0,0,1,1,0,0,1,1,1
+American Society of Civil Engineers,NA,NA,"trainee, undergraduate",0,12,0,,575,1,4,1,convention center,1,1,0,0,0,0,1,1,1,1,1,0,1,1,0,0,1,1,1
+American Society of Criminology,NA,NA,non-member,0,12,0,,260,0,4,0,hotel,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+American Society of Criminology,2200,1,regular,215,12,1,income,215,1,4,0,hotel,0,0,0.5,1,0,0,0,1,1,1,1,1,1,1,0,0,0,0,0
+American Society of Criminology,NA,NA,retired,215,12,0,,215,1,4,0,hotel,0,0,0.5,1,0,0,0,1,1,1,1,1,1,1,0,0,0,0,0
+American Society of Criminology,NA,NA,"trainee, undergraduate OR graduate",65,12,0,,65,1,4,0,hotel,0,0,0.5,0,0,0,0,1,1,0,1,1,1,1,0,0,0,0,0
+"American Society of Heating, Refrigerating, and Air-Conditioning Engineers",NA,NA,affiliate,70,12,0,,835,1,5,0.5,convention center,0.5,0,1,1,0,0,0,1,0,0,1,0,1,0,1,0,0,1,0
+"American Society of Heating, Refrigerating, and Air-Conditioning Engineers",NA,NA,affiliate,285,12,0,,1090,1,5,0.5,convention center,1,0,1,1,0,0,1,1,1,1,1,0,1,0,1,0,0,1,1
+"American Society of Heating, Refrigerating, and Air-Conditioning Engineers",NA,NA,emerging nations,100,12,1,career stage,835,1,5,0.5,convention center,0.5,0,1,0,0,0,0,1,0,0,1,0,1,0,1,0,0,1,0
+"American Society of Heating, Refrigerating, and Air-Conditioning Engineers",NA,NA,non-member,0,12,0,,1090,0,5,0.5,convention center,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+"American Society of Heating, Refrigerating, and Air-Conditioning Engineers",NA,NA,regular,285,12,0,,835,1,5,0.5,convention center,1,0,1,1,0,0,1,1,1,1,1,0,1,0,1,0,0,1,1
+"American Society of Heating, Refrigerating, and Air-Conditioning Engineers",NA,NA,"trainee, undergraduate",30,12,0,,25,1,5,0.5,convention center,0.5,0,1,1,0,0,0,1,0,0,1,0,1,0,1,0,0,1,0
+American Society of Mammologists ,NA,NA,early career,40,12,0,,475,1,5,1,educational institution,0,0,1,0,1,0,0,1,1,1,1,1,0,0,1,1,0,0,0
+American Society of Mammologists ,NA,NA,emerging nations,20,12,0,,200,1,5,1,educational institution,0,0,1,0,1,0,0,1,1,1,1,1,0,1,1,1,0,0,0
+American Society of Mammologists ,NA,NA,life,776,indefinite,1,career stage,200,1,5,1,educational institution,0,0,1,0,1,0,0,1,1,1,1,1,0,0,1,1,0,0,0
+American Society of Mammologists ,NA,NA,non-member,0,12,0,,575,0,5,1,educational institution,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0
+American Society of Mammologists ,2200,1,regular,55,12,0,,475,1,5,1,educational institution,0,0,1,0,1,0,0,1,1,1,1,1,0,0,1,1,0,0,0
+American Society of Mammologists ,NA,NA,"trainee, undergraduate OR graduate",25,12,0,,235,1,5,1,educational institution,0,0,1,0,1,0,0,1,1,1,1,1,0,0,1,1,0,0,0
+American Society of Mechanical Engineers,NA,NA,early career,134,12,1,time from graduation,1550,1,6,1,convention center,0.5,0.5,0.5,0,1,1,1,1,1,1,1,0,1,1,0,0,1,1,1
+American Society of Mechanical Engineers,NA,NA,emerging nations,79,12,1,country of residence,800,1,6,1,convention center,0.5,0.5,0.5,0,1,1,1,1,1,1,1,0,1,1,0,0,1,1,1
+American Society of Mechanical Engineers,NA,NA,non-member,0,12,0,,1750,0,6,1,convention center,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+American Society of Mechanical Engineers,68000,1,regular,158,12,0,,1550,1,6,1,convention center,0.5,0.5,0.5,0,1,1,1,1,1,1,1,0,1,1,0,0,1,1,1
+American Society of Mechanical Engineers,NA,NA,retired,79,12,0,,1550,1,6,1,convention center,0.5,0.5,0.5,0,1,1,1,1,1,1,0,0,1,1,0,0,1,1,1
+American Society of Mechanical Engineers,NA,NA,"trainee, undergraduate OR graduate",25,12,0,,800,1,6,1,convention center,0.5,0.5,0.5,0,1,1,1,1,0,0,1,0,1,1,0,0,1,1,1
+American Society of Plant Biologists,NA,NA,emerging nations,83,12,1,"career stage, country of residence",210,1,5,0.5,convention center,1,0,1,0,0.5,0,0,0,1,1,1,1,1,0,0,0,0,0,1
+American Society of Plant Biologists,NA,NA,K-12 educator,60,12,0,,410,1,5,0.5,convention center,1,0,1,0,0.5,0,0,0,1,1,1,1,1,0,0,0,0,0,1
+American Society of Plant Biologists,NA,NA,non-member,0,12,0,,1250,0,5,0.5,convention center,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+American Society of Plant Biologists,NA,NA,regular,165,12,0,,925,1,5,0.5,convention center,1,0,1,0,0.5,0,0,0,1,1,1,1,1,0,0,0,0,0,1
+American Society of Plant Biologists,NA,NA,retired,0,12,0,,925,1,5,0.5,convention center,1,0,1,0,0.5,0,0,0,1,1,1,1,1,0,0,0,0,0,1
+American Society of Plant Biologists,NA,NA,retired,80,12,0,,600,1,5,0.5,convention center,1,0,1,0,0.5,0,0,0,1,1,1,1,1,0,0,0,0,0,1
+American Society of Plant Biologists,NA,NA,"trainee, graduate",60,12,0,,435,1,5,0.5,convention center,1,0,1,0,0.5,0,0,0,1,1,1,1,1,0,0,0,0,0,1
+American Society of Plant Biologists,NA,NA,"trainee, postgraduate",80,12,0,,625,1,5,0.5,convention center,1,0,1,0,0.5,0,0,0,1,1,1,1,1,0,0,0,0,0,1
+American Society of Plant Biologists,NA,NA,"trainee, undergraduate",40,12,0,,210,1,5,0.5,convention center,1,0,1,0,0.5,0,0,0,1,1,1,1,1,0,0,0,0,0,1
+American Society of Plant Taxonomists,NA,NA,emerging nations,30,12,0,,385,1,5,0.5,convention center,0,0,1,0,1,0,0,1,1,1,1,1,1,0,0,0,0,0,0
+American Society of Plant Taxonomists,NA,NA,life,1000,indefinite,0,,640,1,5,0.5,convention center,0,0,1,0,1,0,0,1,1,1,1,1,1,0,0,0,0,0,0
+American Society of Plant Taxonomists,NA,NA,non-member,0,12,0,,840,0,5,0.5,convention center,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0
+American Society of Plant Taxonomists,800,1,regular,70,12,0,,640,1,5,0.5,convention center,0,0,1,0,1,0,0,1,1,1,1,1,1,0,0,0,0,0,0
+American Society of Plant Taxonomists,NA,NA,retired,0,12,0,,250,1,5,0.5,convention center,0,0,1,0,1,0,0,1,1,1,1,1,1,0,0,0,0,0,0
+American Society of Plant Taxonomists,NA,NA,retired,40,12,0,,250,1,5,0.5,convention center,0,0,1,0,1,0,0,1,1,1,1,1,1,0,0,0,0,0,0
+American Society of Plant Taxonomists,NA,NA,"trainee, postgraduate",30,12,0,,535,1,5,0.5,convention center,0,0,1,0,1,0,0,1,1,1,1,1,1,0,0,0,0,0,0
+American Society of Plant Taxonomists,NA,NA,"trainee, undergraduate OR graduate",20,12,0,,385,1,5,0.5,convention center,0,0,1,0,1,0,0,1,1,1,1,1,1,0,0,0,0,0,0
+American Sociological Association,NA,NA,early career,61,12,0,,191,1,5,0,hotel,1,0,1,1,0,1,0.5,1,1,1,1,1,1,0,1,0,0,0,1
+American Sociological Association,NA,NA,emerging nations,61,12,0,,191,1,5,0,hotel,1,0,1,0,0,1,0.5,1,1,1,1,1,1,0,1,0,0,0,1
+American Sociological Association,NA,NA,K-12 educator,61,12,0,,191,1,5,0,hotel,1,0,1,1,0,1,0.5,1,1,1,1,1,1,0,1,0,0,0,1
+American Sociological Association,NA,NA,non-member,0,12,0,,467,0,5,0,hotel,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+American Sociological Association,NA,NA,regular,302,12,1,income,330,1,5,0,hotel,1,0,1,1,0,1,0.5,1,1,1,1,1,1,0,1,0,0,0,1
+American Sociological Association,NA,NA,retired,57,12,0,,191,1,5,0,hotel,1,0,1,1,0,1,0.5,1,1,1,1,1,1,0,1,0,0,0,1
+American Sociological Association,NA,NA,"trainee, undergraduate OR graduate",57,12,0,,191,1,5,0,hotel,1,0,1,1,0,1,0.5,1,1,1,1,1,1,0,1,0,0,0,1
+American Solar Energy Society,NA,NA,affiliate,50,12,0,,680,1,3,1,educational institution,1,0,0,0,0,1,0,0,1,1,0,1,1,1,1,0,0,0,1
+American Solar Energy Society,NA,NA,life,1500,indefinite,1,income,600,1,3,1,educational institution,1,0,0,0,0,1,0,0,1,1,0,1,1,1,1,0,0,0,1
+American Solar Energy Society,NA,NA,non-member,0,12,0,,800,0,3,1,educational institution,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+American Solar Energy Society,TBD,1,regular,139,12,0,,600,1,3,1,educational institution,1,0,0,0,0,1,0,0,1,1,0,1,1,1,1,0,0,0,1
+American Solar Energy Society,NA,NA,retired,55,12,0,,600,1,3,1,educational institution,1,0,0,0,0,1,0,0,1,1,0,1,1,1,1,0,0,0,1
+American Solar Energy Society,NA,NA,"trainee, undergraduate OR graduate",39,12,0,,240,1,3,1,educational institution,1,0,0,0,0,1,0,0,1,1,0,1,1,1,1,0,0,0,1
+American Speech-Language-Hearing Association,NA,NA,affiliate,90,12,0,,509,1,3,0,convention center,1,0,1,0,0,0,1,0,1,1,0,0,1,1,1,0,1,1,1
+American Speech-Language-Hearing Association,NA,NA,affiliate,249,12,0,,359,1,3,0,convention center,1,0,1,0,0,0,1,0,1,1,0,0,1,1,1,0,1,1,1
+American Speech-Language-Hearing Association,NA,NA,early career,286,12,0,,509,1,3,0,convention center,1,0,1,0,0,0,1,0,1,1,0,0,1,1,1,0,1,1,1
+American Speech-Language-Hearing Association,NA,NA,non-member,0,12,0,,699,0,3,0,convention center,0.5,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+American Speech-Language-Hearing Association,NA,NA,regular,114,12,0,,509,1,3,0,convention center,1,0,1,0,0,0,1,0,1,1,0,0,1,1,1,0,1,1,1
+American Speech-Language-Hearing Association,NA,NA,retired,71,12,0,,95,1,3,0,convention center,1,0,1,0,0,0,1,0,1,1,0,0,1,1,1,0,1,1,1
+American Speech-Language-Hearing Association,NA,NA,"trainee, graduate",150,12,0,,240,1,3,0,convention center,1,0,1,0,0,0,1,0,1,1,0,0,1,1,1,0,1,1,1
+American Statistical Association,NA,NA,early career,98,12,0,,605,1,6,0,convention center,1,0,1,0,0,1,1,1,1,1,0,1,1,0,1,0,0,0,0
+American Statistical Association,NA,NA,emerging nations,10,12,0,,95,1,6,0,convention center,1,0,1,0,0,1,1,1,1,1,0,1,1,0,1,0,0,0,0
+American Statistical Association,NA,NA,K-12 educator,60,12,0,,95,1,6,0,convention center,1,0,1,0,0,1,1,1,1,1,0,1,1,0,1,0,0,0,0
+American Statistical Association,NA,NA,non-member,0,12,0,,915,,6,0,convention center,0,0,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+American Statistical Association,NA,NA,regular,200,12,0,,605,1,6,0,convention center,1,0,1,0,0,1,1,1,1,1,0,1,1,0,1,0,0,0,0
+American Statistical Association,NA,NA,retired,120,12,0,,245,1,6,0,convention center,1,0,1,0,0,1,1,1,1,1,0,1,1,0,1,0,0,0,0
+American Statistical Association,NA,NA,"trainee, undergraduate OR graduate",30,12,0,,150,1,6,0,convention center,1,0,1,0,0,1,1,1,1,1,0,1,1,0,1,0,0,0,0
+American Water Resources Association,NA,NA,early career,92,12,0,,995,0,3,1,hotel,1,0,0,0,0,1,0.5,0,0,0,0,1,1,0,1,0,0,0,0
+American Water Resources Association,NA,NA,non-member,0,12,0,,995,0,3,1,hotel,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+American Water Resources Association,NA,NA,regular,182,12,0,,795,1,3,1,hotel,1,0,1,0,0.5,1,0.5,0,1,1,0,1,1,0,1,0,0,0,0
+American Water Resources Association,NA,NA,retired,92,12,0,,995,0,3,1,hotel,1,0,0,0,0,1,0.5,0,0,0,0,1,1,0,1,0,0,0,0
+American Water Resources Association,NA,NA,"trainee, undergraduate OR graduate",40,12,0,,350,1,3,1,hotel,1,0,0,0,0,1,0.5,0,0,0,1,1,1,0,1,0,0,0,0
+Animal Behavior Society ,NA,NA,emerging nations,28,12,1,career stage,175,1,5,0.5,hotel,1,1,1,0,0,0,0,1,1,1,1,0,1,1,1,0,0,0,0
+Animal Behavior Society ,NA,NA,life,1411,indefinite,0,,450,1,5,0.5,hotel,1,1,1,0,0,0,0,1,1,1,1,0,1,1,1,0,0,0,0
+Animal Behavior Society ,NA,NA,non-member,0,12,0,,600,0,5,0.5,hotel,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Animal Behavior Society ,1487,1,regular,85,12,0,,450,1,5,0.5,hotel,1,1,1,0,0,0,0,1,1,1,1,0,1,1,1,0,0,0,0
+Animal Behavior Society ,NA,NA,retired,63,12,0,,350,1,5,0.5,hotel,1,1,1,0,0,0,0,1,1,1,1,0,1,1,1,0,0,0,0
+Animal Behavior Society ,NA,NA,"trainee, graduate",34,12,0,,450,1,5,0.5,hotel,1,1,1,0,0,0,0,1,1,1,1,0,1,1,1,0,0,0,0
+Animal Behavior Society ,NA,NA,"trainee, postgraduate",57,12,0,,350,1,5,0.5,hotel,1,1,1,0,0,0,0,1,1,1,1,0,1,1,1,0,0,0,0
+Animal Behavior Society ,NA,NA,"trainee, undergraduate",28,24,0,,175,1,5,0.5,hotel,1,1,1,0,0,0,0,1,1,1,1,0,1,1,1,0,0,0,0
+Archaeological Institute of America,NA,NA,affiliate,55,12,0,,300,1,4,0,hotel,1,1,0.5,0.5,0,1,0.5,1,1,1,0,1,0,0,0,0,1,1,1
+Archaeological Institute of America,NA,NA,K-12 educator,45,12,0,,150,1,4,0,hotel,1,1,0.5,0.5,0,1,0.5,1,1,1,0,1,0,0,0,0,1,1,1
+Archaeological Institute of America,NA,NA,life,4000,indefinite,0,,300,1,4,0,hotel,1,1,0.5,0.5,0,1,0.5,1,1,1,0,1,0,0,0,0,1,1,1
+Archaeological Institute of America,NA,NA,non-member,0,12,0,,400,0,4,0,hotel,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+Archaeological Institute of America,NA,NA,regular,155,12,0,,300,1,4,0,hotel,1,1,1,0.5,0,1,0.5,1,1,1,1,1,1,0,1,0,1,1,1
+Archaeological Institute of America,NA,NA,retired,115,12,0,,150,1,4,0,hotel,1,1,1,0.5,0,1,0.5,1,1,1,1,1,1,0,1,0,1,1,1
+Archaeological Institute of America,NA,NA,"trainee, graduate",55,12,0,,110,1,4,0,hotel,1,1,1,0.5,0,1,0.5,1,1,1,1,1,1,0,1,0,1,1,1
+Archaeological Institute of America,NA,NA,"trainee, undergraduate",30,12,0,,110,1,4,0,hotel,1,1,0.5,0.5,0,1,0.5,1,1,1,0,1,0,0,0,0,1,1,1
+ASM International,NA,NA,early career,63,12,1,time from graduation,1025,1,4,1,convention center,1,0,1,0,0,1,1,1,1,1,1,1,1,0,1,0,1,1,0
+ASM International,NA,NA,life,2500,indefinite,0,,1025,1,4,1,convention center,1,0,1,0,0,1,1,1,1,1,1,1,1,0,1,0,1,1,0
+ASM International,NA,NA,non-member,0,12,0,,1225,0,4,1,convention center,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+ASM International,NA,NA,regular,135,12,0,,1025,1,4,1,convention center,1,0,1,0,0,1,1,1,1,1,1,1,1,0,1,0,1,1,0
+ASM International,NA,NA,"trainee, undergraduate",15,12,0,,0,1,4,1,convention center,1,0,1,0,0,1,1,1,1,0,1,1,1,0,1,0,1,1,0
+Association for Applied Psychophysiology and Biofeedback,NA,NA,affiliate,225,12,0,,695,1,4,1,hotel,1,0,1,1,0,1,0.5,1,0,0,0,1,0,0,1,0,0,1,1
+Association for Applied Psychophysiology and Biofeedback,NA,NA,early career,149,12,0,,695,1,4,1,hotel,1,0,1,1,0,1,0.5,1,1,1,0,1,0,0,1,0,0,1,1
+Association for Applied Psychophysiology and Biofeedback,NA,NA,non-member,0,12,0,,815,0,4,1,hotel,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Association for Applied Psychophysiology and Biofeedback,550,1,regular,225,12,1,income,695,1,4,1,hotel,1,0,1,1,0,1,0.5,1,1,1,0,1,0,0,1,0,0,1,1
+Association for Applied Psychophysiology and Biofeedback,NA,NA,retired,154,12,0,,695,1,4,1,hotel,1,0,1,1,0,1,0.5,1,1,1,0,1,0,0,1,0,0,1,1
+Association for Applied Psychophysiology and Biofeedback,NA,NA,"trainee, undergraduate OR graduate",59,12,0,,175,1,4,1,hotel,1,0,1,1,0,1,0.5,1,1,1,0,1,0,0,1,0,0,1,1
+Association for Chemoreception Sciences,NA,NA,affiliate,98,12,0,,350,1,4,1,hotel,0,0,1,0,0.5,0,0,1,0,0,1,1,1,0,1,0,0,0,0
+Association for Chemoreception Sciences,NA,NA,early career,98,12,0,,350,1,4,1,hotel,1,0,1,0,0.5,0,0,1,1,1,1,1,1,0,0,0,0,0,0
+Association for Chemoreception Sciences,NA,NA,emerging nations,98,12,0,,350,1,4,1,hotel,1,0,1,0,0.5,0,0,1,1,1,1,1,1,0,0,0,0,0,0
+Association for Chemoreception Sciences,NA,NA,non-member,0,12,0,,1250,0,4,1,hotel,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0
+Association for Chemoreception Sciences,NA,NA,regular,265,12,0,,850,1,4,1,hotel,1,0,1,0,0.5,0,0,1,1,1,1,1,1,0,0,0,0,0,0
+Association for Chemoreception Sciences,NA,NA,retired,83,12,0,,400,1,4,1,hotel,1,0,1,0,0.5,0,0,1,1,1,1,1,1,0,0,0,0,0,0
+Association for Chemoreception Sciences,NA,NA,"trainee, graduate",108,12,0,,350,1,4,1,hotel,1,0,1,0,0.5,0,0,1,1,1,1,1,1,0,0,0,0,0,0
+Association for Chemoreception Sciences,NA,NA,"trainee, postgraduate",133,12,0,,500,1,4,1,hotel,1,0,1,0,0.5,0,0,1,1,1,1,1,1,0,0,0,0,0,0
+Association for Chemoreception Sciences,NA,NA,"trainee, undergraduate",98,12,0,,350,1,4,1,hotel,1,0,1,0,0.5,0,0,1,1,1,1,1,1,0,0,0,0,0,0
+Association for Information Science and Technology,NA,NA,emerging nations,95,12,0,,678,1,3,1,convention center,1,0,0,0,0,1,1,1,1,1,0,1,1,1,1,0,0,0,0
+Association for Information Science and Technology,NA,NA,emerging nations,125,12,0,,678,1,3,1,convention center,1,0,0,0,0,1,1,1,1,1,0,1,1,1,1,0,0,0,0
+Association for Information Science and Technology,NA,NA,non-member,0,12,0,,1780,0,3,1,convention center,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+Association for Information Science and Technology,NA,NA,other,630,12,0,,1355,1,3,1,convention center,1,0,0,0,0,1,1,1,1,1,0,1,1,1,1,0,0,0,1
+Association for Information Science and Technology,NA,NA,regular,245,12,0,,1355,1,3,1,convention center,1,0,0,0,0,1,1,1,1,1,0,1,1,1,1,0,0,0,0
+Association for Information Science and Technology,NA,NA,retired,100,12,0,,1355,1,3,1,convention center,1,0,0,0,0,1,1,1,1,1,0,1,1,1,1,0,0,0,0
+Association for Information Science and Technology,NA,NA,"trainee, undergraduate OR graduate",20,12,0,,0,1,3,1,convention center,1,0,0,0,0,1,1,1,1,1,0,1,1,1,1,0,0,0,0
+Association for Interdisciplinary Studies,NA,NA,non-member,0,12,0,,542,0,3,1,educational institution,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+Association for Interdisciplinary Studies,NA,NA,regular,75,12,1,income,399,1,3,1,educational institution,0,0,1,0,0,0,1,1,0,0,0,0,1,0,0,0,0,0,0
+Association for Interdisciplinary Studies,NA,NA,"trainee, undergraduate OR graduate",30,12,0,,228,1,3,1,educational institution,0,0,1,0,0,0,1,1,0,0,0,0,1,0,0,0,0,0,0
+Association for Psychological Science,NA,NA,affiliate,160,12,0,,500,1,4,0.5,hotel,0,0,1,0,0,1,1,1,0,0,1,1,1,1,0,0,1,0,0
+Association for Psychological Science,NA,NA,early career,146,12,0,,500,1,4,0.5,hotel,0,0,1,0,0,1,1,1,0,0,1,1,1,1,0,0,1,0,0
+Association for Psychological Science,NA,NA,life,5000,indefinite,0,,500,1,4,0.5,hotel,0,0,1,0,0,1,1,1,0,0,1,1,1,1,0,0,1,0,0
+Association for Psychological Science,NA,NA,non-member,0,12,0,,775,0,4,0.5,hotel,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Association for Psychological Science,NA,NA,regular,257,12,0,,500,1,4,0.5,hotel,0,0,1,0,0,1,1,1,0,0,1,1,1,1,0,0,1,0,0
+Association for Psychological Science,NA,NA,retired,98,12,0,,500,1,4,0.5,hotel,0,0,1,0,0,1,1,1,0,0,1,1,1,1,0,0,1,0,0
+Association for Psychological Science,NA,NA,"trainee, graduate",91,12,0,,249,1,4,0.5,hotel,0,0,1,0,0,1,1,1,0,0,1,1,1,1,0,0,1,0,0
+Association for Psychological Science,NA,NA,"trainee, postgraduate",146,12,0,,500,1,4,0.5,hotel,0,0,1,0,0,1,1,1,0,0,1,1,1,1,0,0,1,0,0
+Association for Psychological Science,NA,NA,"trainee, undergraduate",44,12,0,,249,1,4,0.5,hotel,0,0,1,0,0,1,1,1,0,0,1,1,1,1,0,0,1,0,0
+Association for Research on Nonprofit Organizations and Voluntary Action,NA,NA,regular,176,12,1,income,551,0,3,0.5,hotel,1,0,1,0,0,0,0,0,0,1,1,1,1,0,0,0,0,0,0
+Association for Research on Nonprofit Organizations and Voluntary Action,NA,NA,retired,60,12,0,,285,0,3,0.5,hotel,1,0,1,0,0,0,0,0,0,1,1,1,1,0,0,0,0,0,0
+Association for Research on Nonprofit Organizations and Voluntary Action,NA,NA,"trainee, undergraduate OR graduate",60,12,0,,290,0,3,0.5,hotel,1,0,1,0,0,0,0,0,0,1,1,1,1,0,0,0,0,0,0
+Association for Symbolic Logic,NA,NA,emerging nations,18,12,0,,45,1,4,0,educational institution,0,0,1,1,0,0,0.5,1,1,1,1,1,0,0,0,0,0,0,0
+Association for Symbolic Logic,NA,NA,non-member,0,12,0,,75,0,4,0,educational institution,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Association for Symbolic Logic,NA,NA,regular,114,12,1,income,45,1,4,0,educational institution,0,0,1,1,0,0,0.5,1,0,0,1,1,0,0,0,0,0,0,0
+Association for Symbolic Logic,NA,NA,retired,0,12,0,,0,1,4,0,educational institution,0,0,0,1,0,0,0.5,1,1,1,1,1,0,0,0,0,0,0,0
+Association for Symbolic Logic,NA,NA,retired,57,12,0,,45,1,4,0,educational institution,0,0,1,1,0,0,0.5,1,1,1,1,1,0,0,0,0,0,0,0
+Association for Symbolic Logic,NA,NA,"trainee, undergraduate OR graduate",57,12,0,,0,1,4,0,educational institution,0,0,1,1,0,0,0.5,1,1,1,1,1,0,0,0,0,0,0,0
+Association for the Advancement of Artificial Intelligence,NA,NA,emerging nations,19,12,1,career stage,475,1,7,0,educational institution,0,0,0.5,0,0,1,0.5,0,0,0,1,1,1,0,0,0,0,0,1
+Association for the Advancement of Artificial Intelligence,NA,NA,life,2025,indefinite,0,,995,1,7,0,educational institution,0,0,0.5,0,0,1,0.5,0,1,1,1,1,1,0,0,0,0,0,1
+Association for the Advancement of Artificial Intelligence,NA,NA,non-member,0,12,0,,1120,0,7,0,educational institution,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Association for the Advancement of Artificial Intelligence,NA,NA,regular,135,12,0,,995,1,7,0,educational institution,0,0,0.5,0,0,1,0.5,0,1,1,1,1,0,0,1,0,0,0,1
+Association for the Advancement of Artificial Intelligence,NA,NA,retired,50,12,0,,995,1,7,0,educational institution,0,0,0.5,0,0,1,0.5,0,0,0,1,1,1,0,1,0,0,0,1
+Association for the Advancement of Artificial Intelligence,NA,NA,"trainee, undergraduate OR graduate",50,12,0,,475,1,7,0,educational institution,0,0,0.5,0,0,1,0.5,0,0,0,1,1,1,0,0,0,0,0,1
+Association for the Clinical and Translational Science,NA,NA,early career,50,12,0,,505,1,4,1,hotel,1,0,1,0,0.5,0,0,1,1,1,1,0,1,0,0,0,0,0,0
+Association for the Clinical and Translational Science,NA,NA,non-member,0,12,0,,775,0,4,1,hotel,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+Association for the Clinical and Translational Science,NA,NA,regular,200,12,0,,685,1,4,1,hotel,1,0,1,0,0.5,0,0,1,1,1,1,0,1,0,0,0,0,0,0
+Association for the Sciences of Limnology and Oceanography,NA,NA,early career,50,12,0,,800,1,6,0.5,convention center,1,0,1,0,0.5,0,0.5,1,0,1,1,0,1,1,0,0,0,0,0
+Association for the Sciences of Limnology and Oceanography,NA,NA,emerging nations,5,12,1,career stage,125,1,6,0.5,convention center,1,0,1,0,0.5,0,0.5,1,0,1,1,0,1,1,0,0,0,0,0
+Association for the Sciences of Limnology and Oceanography,NA,NA,non-member,0,12,0,,1100,0,6,0.5,convention center,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Association for the Sciences of Limnology and Oceanography,NA,NA,regular,120,12,0,,900,1,6,0.5,convention center,1,0,1,0,0.5,0,0.5,1,0,1,1,0,1,1,0,0,0,0,0
+Association for the Sciences of Limnology and Oceanography,NA,NA,retired,30,12,0,,700,1,6,0.5,convention center,1,0,1,0,0.5,0,0.5,1,0,1,1,0,1,1,0,0,0,0,0
+Association for the Sciences of Limnology and Oceanography,NA,NA,"trainee, undergraduate OR graduate",30,12,0,,700,1,6,0.5,convention center,1,0,1,0,0.5,0,0.5,1,0,1,1,0,1,1,0,0,0,0,0
+Association for Women in Mathematics,NA,NA,affiliate,30,12,0,,175,1,3,0,educational institution,0,0,0,0,0,0,0,1,0,1,1,0,1,1,0,1,0,0,0
+Association for Women in Mathematics,NA,NA,affiliate,35,24,0,,175,1,3,0,educational institution,0,0,0,0,0,0,0,1,0,1,1,0,1,1,0,1,0,0,0
+Association for Women in Mathematics,NA,NA,affiliate,40,12,0,,175,1,3,0,educational institution,0,0,0,0,0,0,0,1,0,1,1,0,1,1,0,0,0,0,0
+Association for Women in Mathematics,NA,NA,emerging nations,10,12,0,,25,1,3,0,educational institution,0,0,0,0,0,0,0,1,0,1,1,0,1,1,0,0,0,0,0
+Association for Women in Mathematics,NA,NA,non-member,0,12,0,,250,0,3,0,educational institution,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Association for Women in Mathematics,NA,NA,regular,100,12,1,income,175,1,3,0,educational institution,0,0,0,0,0,0,0,1,0,1,1,0,1,1,0,0,0,0,0
+Association for Women in Mathematics,NA,NA,retired,40,12,0,,175,1,3,0,educational institution,0,0,0,0,0,0,0,1,0,1,1,0,1,1,0,0,0,0,0
+Association for Women in Mathematics,NA,NA,"trainee, undergraduate OR graduate",25,12,0,,25,1,3,0,educational institution,0,0,0,0,0,0,0,1,0,1,1,0,1,1,0,0,0,0,0
+Association of American Geographers,NA,NA,emerging nations,39,12,0,,196,1,5,0,convention center,1,0,1,0,0,0,1,1,1,1,1,1,1,1,1,0,1,1,1
+Association of American Geographers,NA,NA,K-12 educator,70,12,0,,196,1,5,0,convention center,1,0,1,0,0,0,1,1,1,1,1,1,1,1,1,0,1,1,1
+Association of American Geographers,NA,NA,minority-serving institution faculty,92,12,0,,196,1,5,0,convention center,1,0,1,0,0,0,1,1,1,1,1,1,1,1,1,0,1,1,1
+Association of American Geographers,NA,NA,non-member,0,12,0,,1086,0,5,0,convention center,0.5,0,0,0,0,0,0,1,0,0,1,0,1,0,0,0,0,0,0
+Association of American Geographers,NA,NA,regular,242,12,1,income,569,1,5,0,convention center,1,0,1,0,0,0,1,1,1,1,1,1,1,1,1,0,1,1,1
+Association of American Geographers,NA,NA,retired,81,12,0,,196,1,5,0,convention center,1,0,1,0,0,0,1,1,1,1,1,1,1,1,1,0,1,1,1
+Association of American Geographers,NA,NA,"trainee, graduate",70,12,0,,196,1,5,0,convention center,1,0,1,0,0,0,1,1,1,1,1,1,1,1,1,0,1,1,1
+Association of American Geographers,NA,NA,"trainee, postgraduate",70,12,0,,569,1,5,0,convention center,1,0,1,0,0,0,1,1,1,1,1,1,1,1,1,0,1,1,1
+Association of American Geographers,NA,NA,"trainee, undergraduate",54,12,0,,196,1,5,0,convention center,1,0,1,0,0,0,1,1,1,1,1,1,1,1,1,0,1,1,1
+Association of Earth Science Editors,NA,NA,non-member,0,12,0,,UPCOMING,0,5,0,hotel,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Association of Earth Science Editors,125,1,regular,35,12,0,,UPCOMING,1,5,0,hotel,0,0,0,0,0,0,0,1,0,1,0,1,1,0,1,0,0,0,1
+Association of Earth Science Editors,NA,NA,"trainee, undergraduate OR graduate",15,12,0,,UPCOMING,1,5,0,hotel,0,0,0,0,0,0,0,1,0,1,0,1,1,0,1,0,0,0,1
+Association of Southeastern Biologists,NA,NA,affiliate,1000,12,0,,0,1,4,0.5,convention center,0,0,1,0,0.5,0,0,0,1,1,1,0,1,1,0,0,0,0,1
+Association of Southeastern Biologists,NA,NA,life,500,indefinite,0,,400,1,4,0.5,convention center,0,0,1,0,0.5,0,0,0,1,1,1,0,1,1,0,0,0,0,0
+Association of Southeastern Biologists,NA,NA,non-member,0,12,0,,470,,4,0.5,convention center,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+Association of Southeastern Biologists,NA,NA,regular,60,12,0,,400,1,4,0.5,convention center,0,0,1,0,0.5,0,0,0,1,1,1,0,1,1,0,0,0,0,0
+Association of Southeastern Biologists,NA,NA,retired,25,12,0,,210,1,4,0.5,convention center,0,0,1,0,0.5,0,0,0,1,1,1,0,1,1,0,0,0,0,0
+Association of Southeastern Biologists,NA,NA,"trainee, undergraduate OR graduate",25,12,0,,160,1,4,0.5,convention center,0,0,1,0,0.5,0,0,0,1,1,1,0,1,1,0,0,0,0,0
+Behavior Genetics Association,NA,NA,emerging nations,30,12,1,country of residence,140,1,4,1,educational institution,0,0,1,0.5,0,0,0,0,1,1,1,1,1,0,0,0,0,0,0
+Behavior Genetics Association,NA,NA,non-member,0,12,0,,680,0,4,0,educational institution,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+Behavior Genetics Association,NA,NA,regular,100,12,0,,560,1,4,1,educational institution,0,0,1,0.5,0,0,0,0,1,1,1,1,1,0,0,0,0,0,0
+Behavior Genetics Association,NA,NA,retired,50,12,0,,360,1,4,1,educational institution,0,0,1,0.5,0,0,0,0,1,1,1,1,1,0,0,0,0,0,0
+Behavior Genetics Association,NA,NA,retired,70,12,0,,360,1,4,1,educational institution,0,0,1,0.5,0,0,0,0,1,1,1,1,1,0,0,0,0,0,0
+Behavior Genetics Association,NA,NA,"trainee, undergraduate OR graduate",70,12,0,,360,1,4,1,educational institution,0,0,1,0.5,0,0,0,0,1,1,1,1,1,0,0,0,0,0,0
+Botanical Society of America,NA,NA,affiliate,25,12,0,,250,1,5,0.5,convention center,0,0,1,0,0,0,0,1,1,0,1,1,1,1,1,0,0,0,0
+Botanical Society of America,NA,NA,affiliate,55,12,0,,250,1,5,0.5,convention center,0,0,1,0,0,0,0,1,1,0,1,1,1,1,1,0,0,0,0
+Botanical Society of America,NA,NA,community college educator,40,12,0,,385,1,5,0.5,convention center,0,0,1,0,0.5,0,0,1,1,1,1,1,1,1,1,0,0,0,0
+Botanical Society of America,NA,NA,emerging nations,15,12,0,,250,1,5,0.5,convention center,0,0,1,0,0.5,0,0,1,1,1,1,1,1,1,1,0,0,0,0
+Botanical Society of America,NA,NA,K-12 educator,25,12,0,,250,1,5,0.5,convention center,0,0,1,0,0.5,0,0,1,1,1,1,1,1,1,1,0,0,0,0
+Botanical Society of America,NA,NA,life,1200,indefinite,0,,640,1,5,0.5,convention center,0,0,1,0,0.5,0,0,1,1,1,1,1,1,1,1,0,0,0,0
+Botanical Society of America,NA,NA,non-member,0,12,0,,840,0,5,0.5,convention center,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+Botanical Society of America,3000,1,regular,100,12,0,,640,1,5,0.5,convention center,0,0,1,0,0.5,0,0,1,1,1,1,1,1,1,1,0,0,0,0
+Botanical Society of America,NA,NA,retired,0,12,0,,250,1,5,0.5,convention center,0,0,1,0,0.5,0,0,1,1,1,1,1,1,1,1,0,0,0,0
+Botanical Society of America,NA,NA,retired,40,12,0,,250,1,5,0.5,convention center,0,0,1,0,0.5,0,0,1,1,1,1,1,1,1,1,0,0,0,0
+Botanical Society of America,NA,NA,"trainee, postgraduate",40,12,0,,535,1,5,0.5,convention center,0,0,1,0,0.5,0,0,1,1,1,1,1,1,1,1,0,0,0,0
+Botanical Society of America,NA,NA,"trainee, undergraduate OR graduate",25,12,0,,385,1,5,0.5,convention center,0,0,1,0,0.5,0,0,1,1,1,1,1,1,1,1,0,0,0,0
+Coastal & Estuarine Research Federation,NA,NA,early career,65,12,0,,545,1,5,0.5,convention center,1,0,1,0,0,0,0.5,1,1,1,0,1,1,1,0,0,0,0,0
+Coastal & Estuarine Research Federation,NA,NA,emerging nations,40,12,0,,325,1,5,0.5,convention center,1,0,1,0,0,0,0.5,1,1,1,0,1,1,1,0,0,0,0,0
+Coastal & Estuarine Research Federation,NA,NA,mid career,100,12,0,,665,1,5,0.5,convention center,1,0,1,0,0,0,0.5,1,1,1,0,1,1,1,0,0,0,0,0
+Coastal & Estuarine Research Federation,NA,NA,non-member,0,12,0,,885,0,5,0.5,convention center,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Coastal & Estuarine Research Federation,1000,1,regular,140,12,0,,665,1,5,0.5,convention center,1,0,1,0,0,0,0.5,1,1,1,0,1,1,1,0,0,0,0,0
+Coastal & Estuarine Research Federation,NA,NA,retired,40,12,0,,665,1,5,0.5,convention center,1,0,1,0,0,0,0.5,1,0,0,0,1,1,1,0,0,0,0,0
+Coastal & Estuarine Research Federation,NA,NA,"trainee, undergraduate OR graduate",35,12,0,,325,1,5,0.5,convention center,1,0,1,0,0,0,0.5,1,1,1,0,1,1,1,0,0,0,0,0
+Council of Science Editors,NA,NA,affiliate,86,12,0,,1328,0,4,1,hotel,0,0,1,0,0,0,0,1,1,1,1,1,1,1,0,0,0,0,0
+Council of Science Editors,NA,NA,emerging nations,58,12,0,,404,1,4,1,hotel,0.5,0,1,0,0,0,0,1,1,1,1,1,1,1,0,0,0,0,0
+Council of Science Editors,NA,NA,non-member,0,12,0,,1328,0,4,1,hotel,0,0,0,0,0,0,0,1,0,0,1,0,1,0,0,0,0,0,0
+Council of Science Editors,NA,NA,regular,247,12,0,,961,1,4,1,hotel,0.5,0,1,1,0,0,0,1,1,1,1,1,1,1,0,0,0,0,0
+Council of Science Editors,NA,NA,retired,98,12,0,,961,1,4,1,hotel,0.5,0,1,1,0,0,0,1,1,1,0,1,1,1,0,0,0,0,0
+Council of Science Editors,NA,NA,"trainee, undergraduate OR graduate",29,12,0,,404,1,4,1,hotel,1,0,1,0,0,0,0,1,1,1,1,1,1,1,0,0,0,0,0
+Council on Undergraduate Research,NA,NA,non-member,0,12,0,,855,0,3,1,convention center,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Council on Undergraduate Research,NA,NA,regular,103,12,0,,785,1,3,1,convention center,0.5,0,1,0,0,0,0.5,1,1,1,1,0,1,1,1,0,0,0,1
+Council on Undergraduate Research,NA,NA,retired,50,12,0,,785,1,3,1,convention center,0.5,0,1,0,0,0,0.5,1,1,1,1,0,1,1,1,0,0,0,1
+Council on Undergraduate Research,NA,NA,"trainee, graduate",74,12,0,,200,1,3,1,convention center,0.5,0,1,0,0,0,0.5,1,1,1,1,0,1,1,1,0,0,0,1
+Council on Undergraduate Research,NA,NA,"trainee, postgraduate",74,12,0,,200,1,3,1,convention center,0.5,0,1,0,0,0,0.5,1,1,1,1,0,1,1,1,0,0,0,1
+Council on Undergraduate Research,NA,NA,"trainee, undergraduate",74,12,0,,200,1,3,1,convention center,0.5,0,1,0,0,0,0.5,1,1,1,1,0,1,1,1,0,0,0,1
+Crop Science Society of America,NA,NA,non-member,0,12,0,,1100,0,4,0,convention center,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+Crop Science Society of America,8000,1,regular,145,12,0,,800,1,4,0,convention center,0.5,0,1,0,0.5,0,1,1,1,0,1,1,1,1,1,0.5,0,0,0
+Crop Science Society of America,NA,NA,retired,75,12,0,,430,1,4,0,convention center,0.5,0,1,0,0.5,0,1,1,1,0,1,1,1,1,1,0.5,0,0,0
+Crop Science Society of America,NA,NA,"trainee, graduate",55,12,0,,430,1,4,0,convention center,0.5,0,1,0,0.5,0,1,1,1,0,1,1,1,1,1,0.5,0,0,0
+Crop Science Society of America,NA,NA,"trainee, undergraduate",35,12,0,,155,1,4,0,convention center,0.5,0,1,0,0.5,0,1,1,1,0,1,1,1,1,1,0.5,0,0,0
+Eastern Psychological Association,NA,NA,non-member,0,12,0,,0,1,3,0,hotel,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+Eastern Psychological Association,NA,NA,regular,175,12,0,,0,1,3,0,hotel,0,0,0,0,0,0,0,0,1,1,0,0,1,0,0,0,0,0,0
+Eastern Psychological Association,NA,NA,"trainee, graduate",55,12,0,,0,1,3,0,hotel,0,0,0,0,0,0,0,0,0,0,1,0,1,0,1,0,0,0,0
+Eastern Psychological Association,NA,NA,"trainee, undergraduate",35,12,0,,0,1,3,0,hotel,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0
+Ecological Society of America,NA,NA,emerging nations,43,12,1,career stage,195,1,7,0.5,convention center,1,0,1,0,0.5,0,0,0,0,0,1,1,1,0,1,0,1,0,1
+Ecological Society of America,NA,NA,life,3019,indefinite,0,,670,1,7,0.5,convention center,1,0,1,0,0.5,0,0,0,0,0,1,1,1,0,1,0,1,0,1
+Ecological Society of America,NA,NA,non-member,0,12,0,,950,0,7,0.5,convention center,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Ecological Society of America,NA,NA,regular,148,12,1,income,670,1,7,0.5,convention center,1,0,1,0,0.5,0,0,0,0,0,1,1,1,0,1,0,1,0,1
+Ecological Society of America,NA,NA,retired,0,12,0,,325,1,7,0.5,convention center,1,0,1,0,0.5,0,0,0,0,0,1,1,1,0,1,0,1,0,1
+Ecological Society of America,NA,NA,"trainee, undergraduate OR graduate",40,12,0,,295,1,7,0.5,convention center,1,0,1,0,0.5,0,0,0,0,0,1,1,1,0,1,0,1,0,1
+Entomological Society of America,NA,NA,early career,100,12,1,time from graduation,535,1,4,0.5,convention center,1,1,1,1,0.5,1,1,1,1,0,1,1,1,1,1,0,0,0,0
+Entomological Society of America,NA,NA,emerging nations,55,12,0,,425,1,4,0.5,convention center,1,1,1,1,0.5,1,1,1,1,0,1,1,1,1,1,0,0,0,0
+Entomological Society of America,NA,NA,non-member,0,12,0,,995,0,4,0.5,convention center,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Entomological Society of America,NA,NA,regular,170,12,0,,715,1,4,0.5,convention center,1,1,1,1,0.5,1,1,1,1,0,1,1,1,1,1,0,0,0,0
+Entomological Society of America,NA,NA,retired,45,12,1,age,425,1,4,0.5,convention center,1,1,1,1,0.5,1,1,1,1,0,1,1,1,1,1,0,0,0,0
+Entomological Society of America,NA,NA,"trainee, undergraduate OR graduate",88,12,0,,535,1,4,0.5,convention center,1,1,1,1,0.5,1,1,1,1,0,1,1,1,1,1,0,0,0,0
+Geochemical Society,NA,NA,emerging nations,15,12,0,,0,1,6,0.5,convention center,1,1,1,1,0.5,1,1,1,1,0,1,1,1,0,1,1,1,0,1
+Geochemical Society,NA,NA,regular,40,12,0,,790,1,6,0.5,convention center,1,1,1,1,0.5,1,1,1,1,0,1,1,1,0,1,1,1,0,1
+Geochemical Society,NA,NA,retired,20,12,1,income,565,1,6,0.5,convention center,1,1,1,1,0.5,1,1,1,1,0,1,1,1,1,1,1,1,0,1
+Geochemical Society,NA,NA,"trainee, undergraduate OR graduate",15,12,1,income,350,1,6,0.5,convention center,1,1,1,1,0.5,1,1,1,1,0,1,1,1,1,1,1,1,0,1
+Geological Society of America,NA,NA,affiliate,45,12,1,"income, country of residence",655,1,4,0.5,convention center,1,1,1,0,0.5,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Geological Society of America,NA,NA,early career,55,12,1,"income, country of residence",400,1,4,0.5,convention center,1,1,1,0,0.5,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Geological Society of America,NA,NA,K-12 educator,45,12,1,"income, country of residence",90,1,4,0.5,convention center,1,1,1,0,0.5,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Geological Society of America,NA,NA,non-member,0,12,0,,980,1,4,0.5,convention center,0,0,0.5,0,0,0.5,0.5,0.5,0,0,0,0,0,0,1,0,0,0,0
+Geological Society of America,16019,1,regular,110,12,1,"income, country of residence",655,1,4,0.5,convention center,1,1,1,0,0.5,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Geological Society of America,NA,NA,"trainee, undergraduate OR graduate",25,12,1,"income, country of residence",195,1,4,0.5,convention center,1,1,1,0,0.5,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Gerontological Society of America,NA,NA,early career,179,12,0,,453,1,4,0,convention center,1,1,1,0,0.5,1,1,1,1,0.5,1,1,1,1,1,0,1,0,1
+Gerontological Society of America,NA,NA,non-member,0,12,0,,1334,0,4,0,convention center,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Gerontological Society of America,NA,NA,retired,111,12,1,career stage,494,1,4,0,convention center,0.5,0.5,0,0,0.5,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+Gerontological Society of America,NA,NA,regular,265,12,0,,771,1,4,0,convention center,1,1,1,0,0.5,1,1,1,1,0.5,1,1,1,1,1,0,1,0,1
+Gerontological Society of America,NA,NA,retired,111,12,0,,494,1,4,0,convention center,1,1,1,0,0.5,1,1,1,1,0.5,1,1,1,1,1,0,1,0,1
+Gerontological Society of America,NA,NA,"trainee, graduate OR postgraduate",99,12,0,,319,1,4,0,convention center,1,1,1,0,0.5,1,1,1,1,0.5,1,1,1,1,1,0,1,0,1
+Gerontological Society of America,NA,NA,"trainee, undergraduate",0,12,0,,0,1,4,0,convention center,1,1,1,0,0.5,1,1,1,1,0.5,1,1,1,1,1,0,1,0,1
+Graduate Women in Science (Sigma Delta Epsilon),NA,NA,affiliate,15,12,0,,175,1,3,0,educational institution,0,0,0,0,0,0,0,1,1,1,1,1,0,0,0,0,0,0,0
+Graduate Women in Science (Sigma Delta Epsilon),NA,NA,early career,60,12,0,,175,1,3,0,educational institution,0,0,0,0,0,0,0,1,1,1,1,1,0,0,0,0,0,0,0
+Graduate Women in Science (Sigma Delta Epsilon),NA,NA,emerging nations,20,12,1,"country of residence, career stage",75,1,3,0,educational institution,0,0,0,0,0,0,0,1,1,1,1,1,0,0,0,0,0,0,0
+Graduate Women in Science (Sigma Delta Epsilon),NA,NA,life,650,indefinite,0,,175,1,3,0,educational institution,0,0,0,0,0,0,0,1,1,1,1,1,0,0,0,0,0,0,0
+Graduate Women in Science (Sigma Delta Epsilon),NA,NA,non-member,0,12,0,,200,0,3,0,educational institution,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Graduate Women in Science (Sigma Delta Epsilon),NA,NA,regular,85,12,0,,175,1,3,0,educational institution,0,0,0,0,0,0,0,1,1,1,1,1,0,0,0,0,0,0,0
+Graduate Women in Science (Sigma Delta Epsilon),NA,NA,retired,35,12,0,,175,1,3,0,educational institution,0,0,0,0,0,0,0,1,1,1,1,1,0,0,0,0,0,0,0
+Graduate Women in Science (Sigma Delta Epsilon),NA,NA,"trainee, graduate",40,12,0,,75,1,3,0,educational institution,0,0,0,0,0,0,0,1,1,1,1,1,0,0,0,0,0,0,0
+History of Science Society,NA,NA,non-member,0,12,1,career stage,235,,4,0,hotel,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
+History of Science Society,NA,NA,regular,113,12,1,income,225,,4,0,hotel,1,1,1,1,0.5,1,1,1,1,1,1,1,1,1,1,0,1,0,0
+History of Science Society,NA,NA,retired,36,12,1,income,225,,4,0,hotel,1,1,1,1,0.5,1,1,1,1,1,1,1,1,1,1,0,1,0,0
+History of Science Society,NA,NA,"trainee, undergraduate OR graduate",68,12,1,income,75,,4,0,hotel,1,1,1,1,0.5,1,1,1,1,1,1,1,1,1,1,0,1,0,0
+Human Biology Association,NA,NA,emerging nations,40,12,1,career stage,60,1,3,0,hotel,1,0,1,0,0,0,0,1,1,1,1,0,1,0,0,0,0,0,0
+Human Biology Association,NA,NA,non-member,0,12,0,,360,0,3,0,hotel,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+Human Biology Association,NA,NA,regular,160,12,0,,140,1,3,0,hotel,1,0,1,0,0,0,0,1,1,1,1,0,1,0,0,0,0,0,0
+Human Biology Association,NA,NA,retired,90,12,0,,140,1,3,0,hotel,1,0,1,0,0,0,0,1,1,1,1,0,1,0,0,0,0,0,0
+Human Biology Association,NA,NA,"trainee, postgraduate",105,12,0,,100,1,3,0,hotel,1,0,1,0,0,0,0,1,1,1,1,0,1,0,0,0,0,0,0
+Human Biology Association,NA,NA,"trainee, undergraduate OR graduate",60,12,0,,60,1,3,0,hotel,1,0,1,0,0,0,0,1,0,0,1,0,1,0,0,0,0,0,0
+Institute for Operations Research and the Management Sciences,NA,NA,non-member,0,12,0,,1195,0,4,1,convention center,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0
+Institute for Operations Research and the Management Sciences,NA,NA,regular,183,12,0,,885,1,4,1,convention center,1,0,1,0,0,1,0.5,1,1,0,1,1,1,1,0,0,0,0,1
+Institute for Operations Research and the Management Sciences,NA,NA,retired,44,12,0,,365,1,4,1,convention center,1,0,1,0,0,1,0.5,1,1,0,1,1,1,1,0,0,0,0,1
+Institute for Operations Research and the Management Sciences,NA,NA,"trainee, undergraduate OR graduate",44,12,0,,365,1,4,1,convention center,1,0,1,0,0,1,0.5,1,1,0,1,1,1,1,0,0,0,0,1
+Institute of Food Technologists,NA,NA,early career,98,12,1,time from graduation,895,1,4,0.5,convention center,1,0.5,0.5,0,0,1,1,1,1,1,0,1,1,0,0,0,0,0,1
+Institute of Food Technologists,NA,NA,early career,142,12,1,time from graduation,895,1,4,0.5,convention center,1,0.5,0.5,0,0,1,1,1,1,1,0,1,1,0,0,0,0,0,1
+Institute of Food Technologists,NA,NA,early career,197,12,1,time from graduation,895,1,4,0.5,convention center,1,0.5,0.5,0,0,1,1,1,1,1,0,1,1,0,0,0,0,0,1
+Institute of Food Technologists,NA,NA,non-member,0,12,0,,1315,0,4,0.5,convention center,0,0,0,0,0,0,0,1,0,0,0,0,0.5,0,0,0,0,0,0
+Institute of Food Technologists,11000,1,regular,225,12,0,,895,1,4,0.5,convention center,1,0.5,0.5,0,0,1,1,1,1,1,0,1,1,0,0,0,0,0,1
+Institute of Food Technologists,NA,NA,retired,25,12,0,,310,1,4,0.5,convention center,1,0.5,0.5,0,0,1,1,1,1,1,0,1,1,0,0,0,0,0,1
+Institute of Food Technologists,NA,NA,"trainee, undergraduate OR graduate",50,12,0,,135,1,4,0.5,convention center,1,0.5,1,0,0,1,1,1,1,1,1,1,1,0,0,0,0,0,1
+Institute of Industrial Engineers,NA,NA,non-member,0,12,0,,1780,0,4,0.5,hotel,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Institute of Industrial Engineers,NA,NA,regular,184,12,0,,1575,1,4,0.5,hotel,1,0,1,0,0,1,0.5,1,1,1,1,1,1,0,0,0,1,1,1
+Institute of Industrial Engineers,NA,NA,"trainee, undergraduate OR graduate",44,12,0,,590,1,4,0.5,hotel,1,0,0,0,0,1,0,1,1,0,1,1,1,0,0,0,1,1,1
+Institute on Religion in an Age of Science,NA,NA,non-member,0,12,0,,400,0,8,0,hotel,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Institute on Religion in an Age of Science,NA,NA,regular,47,12,1,income,300,1,8,0,hotel,0,0,0,0,0,1,0,0,0,0,1,0,0,0,1,0,0,0,0
+International Association for Impact Assessment,NA,NA,non-member,0,12,0,,980,0,3,0.5,convention center,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+International Association for Impact Assessment,NA,NA,regular,95,12,1,country of residence,815,1,3,0.5,convention center,1,1,1,0,0,0,0,0,1,1,1,1,0,0,0,0,0,0,0
+International Association for Impact Assessment,NA,NA,"trainee, undergraduate OR graduate",45,12,0,,290,1,3,0.5,convention center,1,1,1,0,0,0,0,0,1,1,1,1,0,0,0,0,0,0,0
+"International Biometric Society, Eastern and Western North American Regions",NA,NA,non-member,0,12,0,,795,0,4,0.5,hotel,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+"International Biometric Society, Eastern and Western North American Regions",NA,NA,regular,170,12,0,,550,1,4,0.5,hotel,1,0,1,0.5,0,1,1,1,1,1,1,1,0,0,0,0,0,0,0
+"International Biometric Society, Eastern and Western North American Regions",NA,NA,regular,180,12,0,,550,1,4,0.5,hotel,1,0,1,1,0,1,1,1,1,1,1,1,0,0,0,0,0,0,0
+"International Biometric Society, Eastern and Western North American Regions",NA,NA,"trainee, undergraduate OR graduate",25,12,0,,190,1,4,0.5,hotel,1,0,1,0.5,0,1,1,1,0,0,1,1,0,0,0,0,0,0,0
+International Communication Association,NA,NA,early career,98,12,1,country of residence,263,1,5,1,convention center,0,0,1,0,1,0,0.5,1,1,1,1,1,1,0,0,0,0,0,0
+International Communication Association,NA,NA,life,5000,indefinite,1,country of residence,0,1,5,1,convention center,0,0,1,0,1,0,0.5,1,1,1,1,1,1,0,0,0,0,0,0
+International Communication Association,NA,NA,non-member,0,12,0,,845,0,5,1,convention center,0,0,0,0,0,0,0,0,0,0,0,0,0.5,0,0,0,0,0,0
+International Communication Association,NA,NA,regular,195,12,1,country of residence,478,1,5,1,convention center,0,0,1,0,1,0,0.5,1,1,1,1,1,1,0,0,0,0,0,0
+International Communication Association,NA,NA,retired,98,12,1,country of residence,263,1,5,1,convention center,0,0,1,0,1,0,0.5,1,1,1,1,1,1,0,0,0,0,0,0
+International Communication Association,NA,NA,"trainee, undergraduate OR graduate",98,12,1,country of residence,263,1,5,1,convention center,0,0,1,0,1,0,0.5,1,1,1,1,1,1,0,0,0,0,0,0
+International Society for Computational Biology,NA,NA,life,2175,indefinite,1,age,1072,1,5,1,convention center,1,0,0.5,0,0.5,0,0.5,1,1,0,1,1,1,0,0,0,0,0,1
+International Society for Computational Biology,NA,NA,non-member,0,12,0,,1383,0,5,1,convention center,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+International Society for Computational Biology,NA,NA,regular,145,12,1,country of residence,1072,1,5,1,convention center,1,0,0.5,0,0.5,0,0.5,1,1,0,1,1,1,0,0,0,0,0,1
+International Society for Computational Biology,NA,NA,"trainee, postgraduate",50,12,1,country of residence,789,1,5,1,convention center,1,0,0.5,0,0.5,0,0.5,1,1,0,1,1,1,0,0,0,0,0,1
+International Society for Computational Biology,NA,NA,"trainee, undergraduate OR graduate",50,12,1,country of residence,789,1,5,1,convention center,1,0,0.5,0,0.5,0,0.5,1,1,0,1,1,1,0,0,0,0,0,1
+International Society for Educational Planning,NA,NA,non-member,0,12,0,,325,1,3,1,hotel,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,1
+International Society for Educational Planning,NA,NA,regular,125,12,0,,325,1,3,1,hotel,0,0,1,0,0,0,0,0,0,0,1,0,1,1,0,0,0,0,1
+International Society for Molecular Plant-Microbe Interactions,NA,NA,emerging nations,0,12,0,,929,1,5,0.5,convention center,0,0,1,0,1,0,0,1,1,1,1,0,1,0,0,0,0,0,0
+International Society for Molecular Plant-Microbe Interactions,NA,NA,non-member,0,12,0,,1389,0,5,0.5,convention center,0,0,0,0,0,0,0,1,0,0,0,0,0.5,0,0,0,0,0,0
+International Society for Molecular Plant-Microbe Interactions,NA,NA,regular,80,12,0,,929,1,5,0.5,convention center,0,0,1,0,1,0,0,1,1,1,1,0,1,0,0,0,0,0,0
+International Society for Molecular Plant-Microbe Interactions,NA,NA,retired,0,12,0,,929,1,5,0.5,convention center,0,0,1,0,1,0,0,1,1,1,1,0,1,0,0,0,0,0,0
+International Society for Molecular Plant-Microbe Interactions,NA,NA,"trainee, postgraduate",35,12,0,,569,1,5,0.5,convention center,0,0,1,0,1,0,0,1,1,1,1,0,1,0,0,0,0,0,0
+International Society for Molecular Plant-Microbe Interactions,NA,NA,"trainee, undergraduate OR graduate",20,12,0,,569,1,5,0.5,convention center,0,0,1,0,1,0,0,1,1,1,1,0,1,0,0,0,0,0,0
+International Society for the Systems Sciences,NA,NA,emerging nations,95,12,0,,400,1,5,1,educational institution,1,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0
+International Society for the Systems Sciences,NA,NA,non-member,0,12,0,,700,0,5,1,educational institution,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+International Society for the Systems Sciences,NA,NA,regular,115,12,0,,650,1,5,1,educational institution,1,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0
+International Society for the Systems Sciences,NA,NA,retired,105,12,0,,550,1,5,1,educational institution,1,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0
+International Society for the Systems Sciences,NA,NA,"trainee, undergraduate OR graduate",60,12,0,,550,1,5,1,educational institution,1,0,0,0,0,0,0,1,0,0,1,1,0,0,0,0,0,0,0
+International Society of Protistologists,NA,NA,life,825,indefinite,0,,700,0,5,0.5,educational institution,0,0,1,0,0,1,0,0,1,1,1,0,0,0,0,0,0,0,0
+International Society of Protistologists,NA,NA,non-member,0,12,0,,700,0,5,0.5,educational institution,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+International Society of Protistologists,NA,NA,regular,40,12,0,,700,0,5,0.5,educational institution,0,0,1,0,0,1,0,0,1,1,1,0,0,0,0,0,0,0,0
+International Society of Protistologists,NA,NA,retired,20,12,0,,700,0,5,0.5,educational institution,0,0,1,0,0,1,0,0,1,1,1,0,0,0,0,0,0,0,0
+International Society of Protistologists,NA,NA,"trainee, undergraduate OR graduate",20,12,0,,500,1,5,0.5,educational institution,0,0,1,0,0,1,0,0,1,1,1,0,0,0,0,0,0,0,0
+International Society on Thrombosis and Haemostasis,NA,NA,affiliate,35,12,0,,390,1,5,1,convention center,1,0,0.5,0,0.5,0,1,1,1,1,1,1,1,1,0,0,0,0,1
+International Society on Thrombosis and Haemostasis,NA,NA,affiliate,35,12,0,,390,1,5,1,convention center,1,0,1,0,0.5,0,1,1,1,1,1,1,1,1,0,0,0,0,1
+International Society on Thrombosis and Haemostasis,NA,NA,early career,90,12,0,,415,1,5,1,convention center,1,0,1,0,0.5,0,1,1,1,1,1,1,1,1,0,0,0,0,1
+International Society on Thrombosis and Haemostasis,NA,NA,emerging nations,35,12,0,,390,1,5,1,convention center,1,0,1,0,0.5,0,1,1,1,1,1,1,1,1,0,0,0,0,1
+International Society on Thrombosis and Haemostasis,NA,NA,non-member,0,12,0,,1215,0,5,1,convention center,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+International Society on Thrombosis and Haemostasis,NA,NA,regular,120,12,0,,495,1,5,1,convention center,1,0,1,0,0.5,0,1,1,1,1,1,1,1,1,0,0,0,0,1
+International Society on Thrombosis and Haemostasis,NA,NA,regular,180,12,0,,965,1,5,1,convention center,1,0,1,1,0.5,0,1,1,1,1,1,1,1,1,0,0,0,0,1
+International Society on Thrombosis and Haemostasis,NA,NA,retired,0,12,0,,965,1,5,1,convention center,1,0,1,0,0.5,0,1,1,1,1,1,1,1,1,0,0,0,0,1
+International Society on Thrombosis and Haemostasis,NA,NA,"trainee, postgraduate",35,12,0,,390,1,5,1,convention center,1,0,1,0,0.5,0,1,1,1,1,1,1,1,1,0,0,0,0,1
+International Society on Thrombosis and Haemostasis,NA,NA,"trainee, undergraduate OR graduate",0,12,0,,390,1,5,1,convention center,1,0,1,0,0.5,0,1,1,1,1,1,1,1,1,0,0,0,0,1
+International Studies Association,NA,NA,non-member,0,12,1,career stage,1040,0,4,0,convention center,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+International Studies Association,NA,NA,regular,200,12,1,income,264,1,4,0,convention center,1,0,1,0,0,0,0,1,1,1,1,0,1,0,0,0,0,0,0
+International Studies Association,NA,NA,"trainee, undergraduate OR graduate",55,12,0,,80,1,4,0,convention center,1,0,1,0,0,0,0,1,1,1,1,0,1,0,0,0,0,0,0
+International Technology and Engineering Education Association,NA,NA,affiliate,40,12,0,,779,1,4,0,convention center,1,0.5,1,0,1,0,0,1,0,0,1,0,0,0,0,0,0,1,0
+International Technology and Engineering Education Association,NA,NA,non-member,0,12,1,career stage,895,0,4,0,convention center,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+International Technology and Engineering Education Association,NA,NA,regular,95,12,0,,779,1,4,0,convention center,1,0.5,1,0,1,0,0,1,1,1,1,0,1,0,0,0,0,1,0
+International Technology and Engineering Education Association,NA,NA,"trainee, undergraduate OR graduate",40,12,0,,289,1,4,0,convention center,1,0.5,1,0,1,0,0,1,0,0,1,0,1,0,0,0,0,1,0
+Linguistic Society of America,NA,NA,non-member,0,12,0,,799,0,5,0,hotel,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+Linguistic Society of America,NA,NA,regular,137,12,1,"hardship, time from graduation",599,1,5,0,hotel,1,0,1,0.5,1,0,0,1,1,1,1,1,1,0,1,0,0,0,0
+Linguistic Society of America,NA,NA,"trainee, undergraduate OR graduate",46,12,1,hardship,179,1,5,0,hotel,1,0,1,0.5,1,0,0,1,1,1,1,1,1,0,1,0,0,0,0
+Linguistic Society of America,NA,NA,affiliate,97,12,1,hardship,599,1,5,0,hotel,1,0,1,0.5,1,0,0,1,1,1,1,1,1,0,1,0,0,0,0
+Linguistic Society of America,NA,NA,life,2475,indefinite,0,,599,1,5,0,hotel,1,0,1,1,1,0,0,1,1,1,1,1,1,0,1,0,0,0,0
+Linguistic Society of America,NA,NA,K-12 educator,0,12,1,hardship,0,1,5,0,hotel,1,0,1,0.5,1,0,0,1,1,1,1,1,1,0,1,0,0,0,0
+Mathematical Association of America,NA,NA,early career,59,12,0,,618,1,4,0,convention center,1,0,1,0,0,1,0.5,1,1,0,1,1,1,0,1,0,1,1,0
+Mathematical Association of America,NA,NA,K-12 educator,0,12,0,,311,1,4,0,convention center,1,0,1,0,0,1,0.5,1,1,0,1,1,1,0,1,0,1,1,0
+Mathematical Association of America,NA,NA,non-member,0,12,0,,788,0,4,0,convention center,1,0,0,0,0,0.5,0,0,0,0,0,0,1,0,0,0,0,0,0
+Mathematical Association of America,NA,NA,regular,229,12,0,,618,1,4,0,convention center,1,0,1,1,0,1,0.5,1,1,0,1,1,1,0,1,0,1,1,0
+Mathematical Association of America,NA,NA,retired,100,12,0,,220,1,4,0,convention center,1,0,1,0,0,1,0.5,1,1,0,1,1,1,0,1,0,1,1,0
+Mathematical Association of America,NA,NA,"trainee, undergraduate OR graduate",35,12,0,,220,1,4,0,convention center,1,0,1,0,0,1,0.5,1,1,0,1,1,1,0,1,0,1,1,0
+Medical Library Association,NA,NA,affiliate,191,12,0,,954,1,4,1,convention center,0.5,0,1,0,1,0,1,1,1,0,1,1,1,1,0,0,0,0,1
+Medical Library Association,NA,NA,emerging nations,26,12,0,,476,1,4,1,convention center,0.5,0,1,0,1,0,1,1,1,1,1,1,1,1,0,0,0,0,1
+Medical Library Association,NA,NA,international,191,12,0,,476,1,4,1,convention center,0.5,0,1,0,1,0,1,1,1,1,1,1,1,1,0,0,0,0,1
+Medical Library Association,NA,NA,non-member,0,12,0,,1272,0,4,1,convention center,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+Medical Library Association,2300,1,regular,255,12,1,income,954,1,4,1,convention center,0.5,0,1,0,1,0,1,1,1,1,1,1,1,1,0,0,0,0,1
+Medical Library Association,NA,NA,retired,102,12,0,,476,1,4,1,convention center,0.5,0,0,0,0,0,1,1,1,1,0,1,1,1,0,0,0,0,1
+Medical Library Association,NA,NA,"trainee, undergraduate OR graduate",64,12,0,,476,1,4,1,convention center,0.5,0,1,0,1,0,1,1,1,1,1,1,1,1,0,0,0,0,1
+Microscopy Society of America,NA,NA,non-member,0,12,0,,935,0,5,0.5,convention center,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Microscopy Society of America,NA,NA,regular,70,12,0,,865,1,5,0.5,convention center,1,0,1,0,0,1,0,1,1,1,1,1,1,0,1,0,0,0,1
+Microscopy Society of America,NA,NA,retired,0,12,0,,278,1,5,0.5,convention center,1,0,1,0,0,1,0,1,1,1,1,1,1,0,1,0,0,0,1
+Microscopy Society of America,NA,NA,"trainee, undergraduate OR graduate",20,12,0,,216,1,5,0.5,convention center,1,0,1,0,0,1,0,1,1,1,1,1,1,0,1,0,0,0,1
+Midwestern Psychological Association,NA,NA,non-member,0,12,0,,155,0,3,0,hotel,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+Midwestern Psychological Association,NA,NA,regular,45,12,0,,100,1,3,0,hotel,0,0,0,0,0,0,0,0,1,1,1,0,1,0,0,0,0,0,0
+Midwestern Psychological Association,NA,NA,"trainee, graduate",0,12,0,,65,1,3,0,hotel,0,0,0,0,0,0,0,0,1,1,1,0,1,0,0,0,0,0,0
+Midwestern Psychological Association,NA,NA,"trainee, postgraduate",45,12,0,,100,1,3,0,hotel,0,0,0,0,0,0,0,0,1,1,1,0,1,0,0,0,0,0,0
+Mycological Society of America,NA,NA,non-member,0,12,0,,525,0,5,0,educational institution,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+Mycological Society of America,NA,NA,affiliate,20,12,0,,475,1,5,0,educational institution,0,0,0.5,0.5,0,0,0,1,0,0,0,1,1,0,0,0,0,0,1
+Mycological Society of America,NA,NA,affiliate,90,12,0,,475,1,5,0,educational institution,0,0,1,0.5,0,0,0,1,0,0,1,1,1,0,0,0,0,0,1
+Mycological Society of America,NA,NA,early career,30,12,0,,475,1,5,0,educational institution,0,0,0.5,0.5,0,0,0,1,1,1,1,1,1,0,0,0,0,0,1
+Mycological Society of America,NA,NA,K-12 educator,20,12,0,,475,1,5,0,educational institution,0,0,0.5,0.5,0,0,0,1,1,1,1,1,1,0,0,0,0,0,1
+Mycological Society of America,NA,NA,life,2500,indefinite,0,,475,1,5,0,educational institution,0,0,1,0.5,0,0,0,1,1,1,1,1,1,0,0,0,0,0,0
+Mycological Society of America,NA,NA,regular,90,12,0,,475,1,5,0,educational institution,0,0,1,0.5,0,0,0,1,1,1,1,1,1,0,0,0,0,0,1
+Mycological Society of America,NA,NA,retired,0,12,0,,475,1,5,0,educational institution,0,0,1,0.5,0,0,0,1,1,1,1,1,1,0,0,0,0,0,1
+Mycological Society of America,NA,NA,"trainee, high school OR undergraduate OR graduate",30,12,0,,350,1,5,0,educational institution,0,0,0.5,0.5,0,0,0,1,1,1,1,1,1,0,0,0,0,0,1
+National Association for Research in Science Teaching,NA,NA,emerging nations,80,12,0,,255,1,4,1,convention center,1,0,0.5,0,0,0,0,1,1,1,1,1,1,1,0,0,0,0,0
+National Association for Research in Science Teaching,NA,NA,K-12 educator,110,12,0,,255,1,4,1,convention center,1,0,0.5,0,0,0,0,1,1,1,1,1,1,1,0,0,0,0,0
+National Association for Research in Science Teaching,NA,NA,non-member,0,12,0,,725,0,4,1,convention center,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+National Association for Research in Science Teaching,NA,NA,regular,210,12,0,,450,1,4,1,convention center,1,0,0.5,0,0,0,0,1,1,1,1,1,1,1,0,0,0,0,0
+National Association for Research in Science Teaching,NA,NA,retired,90,12,0,,450,1,4,1,convention center,1,0,0.5,0,0,0,0,1,1,1,1,1,1,1,0,0,0,0,0
+National Association for Research in Science Teaching,NA,NA,"trainee, postgraduate",90,12,0,,255,1,4,1,convention center,1,0,0.5,0,0,0,0,1,1,1,1,1,1,1,0,0,0,0,0
+National Association for Research in Science Teaching,NA,NA,"trainee, undergraduate OR graduate",90,12,0,,255,1,4,1,convention center,1,0,0.5,0,0,0,0,1,1,1,1,1,1,1,0,0,0,0,0
+National Association of Biology Teachers,NA,NA,affiliate,48,12,0,,425,1,4,0,hotel,1,1,1,0,0,0,0,1,0,0,1,0,1,0,0,0,1,1,1
+National Association of Biology Teachers,NA,NA,early career,49,12,0,,340,1,4,0,hotel,1,1,1,0,0,0,0,1,0,0,1,0,1,0,0,0,1,1,1
+National Association of Biology Teachers,NA,NA,international,170,12,0,,425,1,4,0,hotel,1,1,1,1,0,0,0,1,0,0,1,0,1,0,0,0,1,1,1
+National Association of Biology Teachers,NA,NA,non-member,0,12,0,,525,0,4,0,hotel,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+National Association of Biology Teachers,NA,NA,regular,99,12,0,,425,1,4,0,hotel,1,1,1,0,0,0,0,1,0,0,1,0,1,0,0,0,1,1,0
+National Association of Biology Teachers,NA,NA,"trainee, undergraduate OR graduate",49,12,0,,200,1,4,0,hotel,1,1,1,0,0,0,0,1,0,0,1,0,1,0,0,0,1,1,1
+National Association of Geoscience Teachers,NA,NA,K-12 educator,55,12,0,,650,1,4,0,educational institution,1,0.5,1,0,0,0,1,1,1,1,1,0,0,0,0,0,0,0,1
+National Association of Geoscience Teachers,NA,NA,non-member,0,12,0,,750,0,4,0,educational institution,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+National Association of Geoscience Teachers,NA,NA,regular,85,12,1,career stage,650,1,4,0,educational institution,1,0.5,1,0,0,0,1,1,1,1,1,0,0,0,0,0,0,0,1
+National Association of Geoscience Teachers,NA,NA,retired,55,12,0,,650,1,4,0,educational institution,1,0.5,1,0,0,0,1,1,1,1,1,0,0,0,0,0,0,0,1
+National Association of Geoscience Teachers,NA,NA,"trainee, undergraduate OR graduate",35,12,0,,525,1,4,0,educational institution,1,0.5,1,0,0,0,1,1,1,1,1,0,0,0,0,0,0,0,1
+National Communication Association,NA,NA,life,4500,indefinite,0,,UPCOMING,1,4,0,convention center,1,0,1,0,0,1,0,1,1,1,1,0,1,0,0,0,0,0,0
+National Communication Association,NA,NA,non-member,0,12,0,,UPCOMING,0,4,0,convention center,0,0,0,0,0,0.5,0,1,0,0,0,0,0,0,0,0,0,0,0
+National Communication Association,6253,1,regular,255,12,1,income,UPCOMING,1,4,0,convention center,1,0,1,0,0,1,0,1,1,1,1,0,1,0,0,0,0,0,0
+National Communication Association,NA,NA,retired,0,12,0,,UPCOMING,1,4,0,convention center,1,0,1,0,0,1,0,1,1,1,1,0,1,0,0,0,0,0,0
+National Communication Association,NA,NA,"trainee, undergraduate OR graduate",75,12,0,,UPCOMING,1,4,0,convention center,1,0,1,0,0,1,0,1,1,1,1,0,1,0,0,0,0,0,0
+National Council of Teachers of Mathematics,NA,NA,non-member,0,12,0,,639,0,4,0,convention center,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+National Council of Teachers of Mathematics,NA,NA,regular,157,12,0,,445,1,4,0,convention center,1,0,1,0,0,0,0.5,1,1,0,1,0,1,0,0.5,0,1,1,0
+National Council of Teachers of Mathematics,NA,NA,"trainee, undergraduate OR graduate",49,12,0,,289,1,4,0,convention center,1,0,1,0,0,0,0.5,1,1,0,1,0,1,0,1,0,1,1,0
+National Council on Family Relations,NA,NA,early career,146,12,0,,509,1,4,1,hotel,1,0,1,0,0,1,1,1,1,1,1,1,1,1,1,0,1,0,1
+National Council on Family Relations,NA,NA,non-member,0,12,0,,739,0,4,1,hotel,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+National Council on Family Relations,NA,NA,regular,193,12,0,,509,1,4,1,hotel,1,0,1,0,0,1,1,1,1,1,1,1,1,1,1,0,1,0,1
+National Council on Family Relations,NA,NA,retired,91,12,0,,212,1,4,1,hotel,1,0,0,0,0,1,1,1,1,1,1,1,1,1,1,0,1,0,1
+National Council on Family Relations,NA,NA,"trainee, graduate OR postgraduate",107,12,0,,209,1,4,1,hotel,1,0,1,0,0,1,1,1,1,1,1,1,1,1,1,0,1,0,1
+National Ground Water Association,NA,NA,affiliate,150,12,0,,300,1,3,0,convention center,1,0,1,0,0,1,0.5,1,0,0,0,1,1,0,1,0,0,1,0
+National Ground Water Association,NA,NA,early career,75,12,0,,225,1,3,0,convention center,1,0,1,0,0.5,1,0.5,1,0,0,1,1,1,0,0,0,0,0,1
+National Ground Water Association,NA,NA,emerging nations,188,12,0,,150,1,3,0,convention center,1,0,1,0,0.5,1,0.5,1,0,0,1,1,1,0,1,0,1,1,1
+National Ground Water Association,NA,NA,non-member,0,12,0,,450,0,3,0,convention center,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+National Ground Water Association,NA,NA,regular,150,12,1,career stage,300,1,3,0,convention center,1,0,1,0,0.5,1,0.5,1,0,0,0,1,1,0,1,0,1,1,1
+National Ground Water Association,NA,NA,retired,0,12,0,,300,1,3,0,convention center,1,0,1,0,0,1,0.5,1,0,0,0,1,1,0,1,0,1,1,1
+National Ground Water Association,NA,NA,"trainee, undergraduate OR graduate",0,48,0,,150,1,3,0,convention center,1,0,1,0,0,1,0.5,1,0,0,1,0,1,0,1,0,0,0,0
+National Marine Educators Association,NA,NA,early career,35,12,0,,550,1,6,1,convention center,0,0,1,0,1,0,0,1,1,1,1,0,0,0,0,0,0,0,1
+National Marine Educators Association,NA,NA,life,600,indefinite,0,,550,1,6,1,convention center,0,0,1,0,1,0,0,1,1,1,1,0,0,0,0,0,0,0,1
+National Marine Educators Association,NA,NA,non-member,0,12,0,,625,0,6,1,convention center,0,0,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+National Marine Educators Association,700,1,regular,60,12,0,,550,1,6,1,convention center,0,0,1,0,1,0,0,1,1,1,1,0,0,0,0,0,0,0,1
+National Marine Educators Association,NA,NA,retired,35,12,0,,550,1,6,1,convention center,0,0,1,0,1,0,0,1,1,1,1,0,0,0,0,0,0,0,1
+National Marine Educators Association,NA,NA,"trainee, undergraduate OR graduate",25,12,0,,100,1,6,1,convention center,0,0,1,0,1,0,0,1,1,1,1,0,0,0,0,0,0,0,1
+National Organization for the Professional Advancement of Black Chemists and Chemical Engineers,NA,NA,K-12 educator,0,12,0,,300,1,4,0,hotel,1,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0
+National Organization for the Professional Advancement of Black Chemists and Chemical Engineers,NA,NA,non-member,0,12,0,,650,0,4,0,hotel,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+National Organization for the Professional Advancement of Black Chemists and Chemical Engineers,NA,NA,regular,150,12,0,,500,1,4,0,hotel,1,0,0,0,0,0,0,0,1,0,1,0,1,1,1,0,0,0,0
+National Organization for the Professional Advancement of Black Chemists and Chemical Engineers,NA,NA,retired,50,12,0,,300,1,4,0,hotel,1,0,0,0,0,0,0,0,0,0,1,0,1,1,0,0,0,0,0
+National Organization for the Professional Advancement of Black Chemists and Chemical Engineers,NA,NA,"trainee, graduate",50,12,0,,300,1,4,0,hotel,1,0,0,0,0,0,0,0,0,0,1,0,1,1,1,0,0,0,0
+National Organization for the Professional Advancement of Black Chemists and Chemical Engineers,NA,NA,"trainee, undergraduate",30,12,0,,100,1,4,0,hotel,1,0,0,0,0,0,0,0,0,0,1,0,1,1,1,0,0,0,0
+National Organization of Research Development Professionals,NA,NA,non-member,0,12,0,,435,0,4,0,online,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+National Organization of Research Development Professionals,NA,NA,regular,249,12,0,,290,1,4,0,online,0,0,0,0,0,0,0,1,1,0,0,1,1,1,1,0,0,0,0
+National Organization of Research Development Professionals,NA,NA,retired,115,12,0,,225,1,4,0,online,0,0,0,0,0,0,0,1,1,0,0,1,1,1,1,0,0,0,0
+National Organization of Research Development Professionals,NA,NA,"trainee, postgraduate",115,12,0,,55,1,4,0,online,0,0,0,0,0,0,0,1,1,0,0,1,1,1,1,0,0,0,0
+National Science Education Leadership Association,NA,NA,non-member,0,12,0,,299,0,1,0,hotel,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+National Science Education Leadership Association,NA,NA,regular,60,12,0,,239,1,1,0,hotel,1,0,1,0,0,0,1,1,1,1,1,1,0,0,0,0,0,0,0
+National Science Education Leadership Association,NA,NA,retired,25,12,0,,239,1,1,0,hotel,1,0,1,0,0,0,1,1,1,1,1,1,0,0,0,0,0,0,0
+National Science Teachers Association,NA,NA,early career,45,12,0,,450,1,4,0,convention center,1,0,1,0,0,0,0.5,1,1,1,1,0,1,0,0,0,0,0,1
+National Science Teachers Association,NA,NA,non-member,0,12,0,,550,0,4,0,convention center,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0
+National Science Teachers Association,NA,NA,regular,90,12,0,,450,1,4,0,convention center,1,0,1,1,0,0,0.5,1,1,1,1,0,1,0,0,0,0,0,1
+National Science Teachers Association,NA,NA,retired,45,12,0,,330,1,4,0,convention center,1,0,1,0,0,0,0.5,1,1,1,1,0,1,0,0,0,0,0,1
+National Science Teachers Association,NA,NA,"trainee, undergraduate OR graduate",45,12,0,,210,1,4,0,convention center,1,0,1,0,0,0,0.5,1,1,1,1,0,1,0,0,0,0,0,1
+National Society of Professional Engineers,NA,NA,non-member,0,12,0,,975,0,3,1,hotel,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+National Society of Professional Engineers,NA,NA,regular,299,12,0,,675,1,3,1,hotel,1,0,0,0,0,1,0,1,0,0,1,0,1,1,1,0,1,1,1
+National Society of Professional Engineers,NA,NA,"trainee, undergraduate OR graduate",0,12,0,,250,1,3,1,hotel,1,0,0,0,0,1,0,1,0,0,1,0,1,1,1,0,1,1,1
+National Speleological Society,NA,NA,affiliate,40,12,0,,335,1,7,0,educational institution,0,1,1,0,0,1,0,1,0,0,1,0,0,0,0,0,1,0,0
+National Speleological Society,NA,NA,life,1000,indefinite,0,,335,1,7,0,educational institution,0,1,1,0,0,1,0,1,0,0,1,0,0,0,0,0,1,0,0
+National Speleological Society,NA,NA,non-member,0,12,0,,380,0,7,0,educational institution,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+National Speleological Society,NA,NA,regular,40,12,0,,335,1,7,0,educational institution,0,1,1,0,0,1,0,1,0,0,1,0,0,0,0,0,1,0,0
+Optical Society,NA,NA,early career,70,12,0,,972,1,4,0.5,convention center,0.5,0.5,1,0,0,1,0.5,1,1,0,1,1,1,0,1,1,0,0,0
+Optical Society,NA,NA,non-member,0,12,0,,1167,0,4,0.5,convention center,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+Optical Society,NA,NA,regular,163,12,0,,972,1,4,0.5,convention center,0.5,0.5,1,0,0,1,0.5,1,1,0,1,1,1,0,1,1,0,0,0
+Optical Society,NA,NA,retired,70,12,0,,583,1,4,0.5,convention center,0.5,0.5,1,0,0,1,0.5,1,1,0,1,1,1,0,1,1,0,0,0
+Optical Society,NA,NA,"trainee, undergraduate OR graduate",20,12,0,,583,1,4,0.5,convention center,0.5,0.5,1,0,0,1,0.5,1,1,0,1,1,1,0,1,1,0,0,0
+Paleontological Society,NA,NA,affiliate,40,12,0,,120,1,4,0.5,convention center,0,0,1,0,1,0,1,1,1,1,1,0,1,0,0,0,0,0,0
+Paleontological Society,NA,NA,early career,40,12,0,,400,1,4,0.5,convention center,0,0,1,0,1,0,1,1,1,1,1,0,1,0,0,0,0,0,0
+Paleontological Society,NA,NA,emerging nations,35,12,1,career stage,200,1,4,0.5,convention center,0,0,1,0,1,0,1,1,1,1,1,0,1,0,0,0,0,0,0
+Paleontological Society,NA,NA,K-12 educator,40,12,0,,85,1,4,0.5,convention center,0,0,1,0,1,0,1,1,1,1,1,0,1,0,0,0,0,0,0
+Paleontological Society,NA,NA,non-member,0,12,0,,890,0,4,0.5,convention center,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+Paleontological Society,NA,NA,regular,85,12,0,,665,1,4,0.5,convention center,0,0,1,0,1,0,1,1,1,1,1,0,1,0,0,0,0,0,0
+Paleontological Society,NA,NA,retired,65,12,0,,665,1,4,0.5,convention center,0,0,1,0,1,0,1,1,1,1,1,0,1,0,0,0,0,0,0
+Paleontological Society,NA,NA,"trainee, undergraduate OR graduate OR postgraduate",40,12,0,,200,1,4,0.5,convention center,0,0,1,0,1,0,1,1,1,1,1,0,1,0,0,0,0,0,0
+Parapsychological Association,NA,NA,affiliate,100,12,0,,425,1,4,0.5,educational institution,0,0,1,0,0,0,0,1,0,0,1,0,0,0,1,0,0,0,0
+Parapsychological Association,NA,NA,affiliate,100,12,0,,425,1,4,0.5,educational institution,0,0,1,0,0,0,0,1,1,1,1,0,0,0,1,0,0,0,0
+Parapsychological Association,NA,NA,non-member,0,12,0,,525,0,4,0.5,educational institution,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Parapsychological Association,NA,NA,regular,100,12,0,,425,1,4,0.5,educational institution,0,0,1,0,0,0,0,1,1,1,1,0,0,1,1,0,0,0,0
+Parapsychological Association,NA,NA,"trainee, high school OR undergraduate OR graduate",50,12,0,,325,1,4,0.5,educational institution,0,0,1,0,0,0,0,1,0,0,1,0,0,1,1,0,0,0,0
+Population Association of America,NA,NA,early career,90,12,0,,410,1,4,1,hotel,1,0,1,0,0,0,0,1,1,0,0,1,1,1,1,0,0,0,1
+Population Association of America,NA,NA,emerging nations,50,12,0,,130,1,4,1,hotel,1,0,1,0,0,0,0,1,1,0,0,1,1,1,1,0,0,0,1
+Population Association of America,NA,NA,non-member,0,12,0,,600,0,4,1,hotel,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+Population Association of America,NA,NA,regular,175,12,0,,410,1,4,1,hotel,1,0,1,0,0,0,0,1,1,0,0,1,1,1,1,0,0,0,1
+Population Association of America,NA,NA,retired,90,12,0,,410,1,4,1,hotel,1,0,1,0,0,0,0,1,1,0,0,1,1,1,1,0,0,0,1
+Population Association of America,NA,NA,"trainee, undergraduate OR graduate",50,12,0,,132,1,4,1,hotel,1,0,1,0,0,0,0,1,1,0,0,1,1,1,1,0,0,0,1
+Poultry Science Association,NA,NA,non-member,0,12,0,,875,0,4,1,convention center,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+Poultry Science Association,NA,NA,regular,120,12,0,,625,1,4,1,convention center,0,0,1,0,0.5,0,0,1,1,1,1,1,1,0,0,0,0,0,0
+Poultry Science Association,NA,NA,retired,0,12,0,,165,1,4,1,convention center,0,0,1,0,0,0,0,1,1,1,1,1,1,0,0,0,0,0,0
+Poultry Science Association,NA,NA,"trainee, postgraduate",60,12,0,,260,1,4,1,convention center,0,0,1,0,0.5,0,0,1,1,1,1,1,1,0,0,0,0,0,0
+Poultry Science Association,NA,NA,"trainee, undergraduate OR graduate",0,12,0,,200,1,4,1,convention center,0,0,1,0,0,0,0,1,0,0,1,1,1,0,0,1,0,0,0
+Psychonomic Society,NA,NA,fellow,120,12,0,,250,1,4,0.5,hotel,0,1,1,0,0,0,0,1,1,1,1,1,1,0,1,0,0,0,0
+Psychonomic Society,NA,NA,non-member,0,12,0,,475,0,4,0.5,hotel,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+Psychonomic Society,NA,NA,regular,85,12,0,,250,1,4,0.5,hotel,0,1,1,0,0,0,0,1,1,1,1,1,1,0,1,0,0,0,0
+Psychonomic Society,NA,NA,retired,0,12,0,,125,1,4,0.5,hotel,0,1,1,0,0,0,0,1,1,1,1,1,1,0,1,0,0,0,0
+Psychonomic Society,NA,NA,"trainee, graduate",25,12,0,,75,1,4,0.5,hotel,0,1,1,0,0,0,0,1,0,0,1,1,1,0,0,0,0,0,0
+Psychonomic Society,NA,NA,"trainee, undergraduate",15,12,0,,50,1,4,0.5,hotel,0,1,1,0,0,0,0,1,0,0,0,1,1,0,0,0,0,0,0
+School Science and Mathematics Association,NA,NA,international,100,12,1,career stage,275,1,3,1,hotel,0,0,1,0,0,0,0,1,1,1,1,0,0,0,0,0,0,0,0
+School Science and Mathematics Association,NA,NA,K-12 educator,50,12,0,,275,1,3,1,hotel,0,0,1,0,0,0,0,1,1,1,1,0,0,0,0,0,0,0,0
+School Science and Mathematics Association,NA,NA,life,900,indefinite,0,,450,1,3,1,hotel,0,0,1,0,0,0,0,1,1,1,1,0,0,0,0,0,0,0,0
+School Science and Mathematics Association,NA,NA,non-member,0,12,0,,550,0,3,1,hotel,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+School Science and Mathematics Association,380,1,regular,100,12,0,,450,1,3,1,hotel,0,0,1,0,0,0,0,1,1,1,1,0,0,0,0,0,0,0,0
+School Science and Mathematics Association,NA,NA,retired,50,12,0,,450,1,3,1,hotel,0,0,1,0,0,0,0,1,1,1,1,0,0,0,0,0,0,0,0
+School Science and Mathematics Association,NA,NA,"trainee, undergraduate OR graduate",50,12,0,,275,1,3,1,hotel,0,0,1,0,0,0,0,1,1,1,1,0,0,0,0,0,0,0,0
+Seismological Society of America,NA,NA,affiliate,90,12,0,,1080,1,5,1,convention center,1,0,1,0,1,0,0,1,1,1,1,0,1,1,0,0,0,0,0
+Seismological Society of America,NA,NA,early career,65,12,0,,698,1,5,1,convention center,1,0,1,0,1,0,0,1,1,1,1,0,1,1,0,0,0,0,0
+Seismological Society of America,NA,NA,emerging nations,55,12,0,,698,1,5,1,convention center,1,0,1,0,1,0,0,1,1,1,1,0,1,1,0,0,0,0,0
+Seismological Society of America,NA,NA,non-member,0,12,1,career stage,1080,0,5,1,convention center,0,0,0,0,0,0,0,1,0,0,0,0,0.5,0,0,0,0,0,0
+Seismological Society of America,NA,NA,regular,150,12,0,,930,1,5,1,convention center,1,0,1,0,1,0,0,1,1,1,1,0,1,1,0,0,0,0,0
+Seismological Society of America,NA,NA,retired,70,12,0,,698,1,5,1,convention center,1,0,1,0,1,0,0,1,1,1,1,0,1,1,0,0,0,0,0
+Seismological Society of America,NA,NA,"trainee, undergraduate OR graduate",35,12,0,,558,1,5,1,convention center,1,0,1,0,1,0,0,1,1,1,1,0,1,1,0,0,0,0,0
+SEPM (Society for Sedimentary Geology),NA,NA,early career,195,12,0,,1060,1,4,0.5,convention center,1,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+SEPM (Society for Sedimentary Geology),NA,NA,emerging nations,15,12,1,career stage,325,1,4,0.5,convention center,1,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+SEPM (Society for Sedimentary Geology),NA,NA,non-member,0,12,0,,1295,0,4,0.5,convention center,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+SEPM (Society for Sedimentary Geology),2000,1,regular,200,12,0,,1060,1,4,0.5,convention center,1,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+SEPM (Society for Sedimentary Geology),NA,NA,"trainee, undergraduate OR graduate",15,12,0,,325,1,4,0.5,convention center,1,0,1,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+Society for Advancement of Biology Education Research ,NA,NA,community college educator,80,12,0,,200,1,4,1,educational institution,1,0,0,0,0,0,0,1,1,1,1,1,1,1,1,0,0,0,0
+Society for Advancement of Biology Education Research ,NA,NA,non-member,0,12,1,career stage,570,0,4,1,educational institution,1,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0,0
+Society for Advancement of Biology Education Research ,700,1,regular,115,12,1,income,450,1,4,1,educational institution,1,0,0,0,0,0,0,1,1,1,1,1,1,1,1,0,0,0,0
+Society for Advancement of Biology Education Research ,NA,NA,"trainee, graduate",35,12,0,,150,1,4,1,educational institution,1,0,0,0,0,0,0,1,1,1,1,1,1,1,1,0,0,0,0
+Society for Advancement of Biology Education Research ,NA,NA,"trainee, postgraduate",75,12,0,,200,1,4,1,educational institution,1,0,0,0,0,0,0,1,1,1,1,1,1,1,1,0,0,0,0
+Society for Advancement of Biology Education Research ,NA,NA,"trainee, undergraduate",20,12,0,,150,1,4,1,educational institution,1,0,0,0,0,0,0,1,1,1,1,1,1,1,1,0,0,0,0
+Society for Advancement of Chicanos and Native Americans in Science,NA,NA,non-member,0,12,0,,725,0,3,1,convention center,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Society for Advancement of Chicanos and Native Americans in Science,8000,1,regular,100,12,0,,625,1,3,1,convention center,1,0,0,0,0,0,0,1,1,1,0,0,1,0,1,0,0,0,0
+Society for Advancement of Chicanos and Native Americans in Science,NA,NA,"trainee, postgraduate",50,12,0,,350,1,3,1,convention center,1,0,0,0,0,0,0,1,1,1,1,0,1,1,1,0,0,0,0
+Society for Advancement of Chicanos and Native Americans in Science,NA,NA,"trainee, undergraduate OR graduate",25,12,0,,475,1,3,1,convention center,1,0,0,0,0,0,0,1,1,1,1,0,1,1,1,0,0,0,0
+Society for American Archaeology,NA,NA,affiliate,75,12,0,,280,1,5,0,convention center,1,0,1,0,0.5,1,0.5,1,1,1,1,1,1,0,0,0,0,0,0
+Society for American Archaeology,NA,NA,affiliate,125,12,0,,280,1,5,0,convention center,1,0,1,0,0.5,1,0.5,1,1,1,1,1,1,0,0,0,0,0,0
+Society for American Archaeology,NA,NA,emerging nations,85,12,1,career stage,155,1,5,0,convention center,1,0,1,0,0.5,1,0.5,1,1,1,1,1,1,0,0,0,0,0,0
+Society for American Archaeology,NA,NA,non-member,0,12,0,,330,0,5,0,convention center,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+Society for American Archaeology,NA,NA,regular,170,12,0,,280,1,5,0,convention center,1,0,1,0,0.5,1,0.5,1,1,1,1,1,1,0,0,0,0,0,0
+Society for American Archaeology,NA,NA,retired,125,12,0,,280,1,5,0,convention center,1,0,1,0,0.5,1,0.5,1,1,1,1,1,1,0,0,0,0,0,0
+Society for American Archaeology,NA,NA,"trainee, undergraduate OR graduate",85,12,0,,185,1,5,0,convention center,1,0,1,0,0.5,1,0.5,1,1,1,1,1,1,0,0,0,0,0,0
+Society for Applied Anthropology,NA,NA,fellow,155,12,0,,245,1,5,0,hotel,0,0,1,0.5,1,0,0,0,1,1,1,0,1,0,0,0,0,0,0
+Society for Applied Anthropology,NA,NA,non-member,0,12,0,,310,0,5,0,hotel,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+Society for Applied Anthropology,NA,NA,regular,125,12,0,,245,1,5,0,hotel,0,0,1,0.5,1,0,0,0,0,1,1,0,1,0,0,0,0,0,0
+Society for Applied Anthropology,NA,NA,retired,65,12,0,,245,1,5,0,hotel,0,0,1,0.5,1,0,0,0,0,1,1,0,1,0,0,0,0,0,0
+Society for Applied Anthropology,NA,NA,retired,80,12,0,,245,1,5,0,hotel,0,0,1,0.5,1,0,0,0,1,1,1,0,1,0,0,0,0,0,0
+Society for Applied Anthropology,NA,NA,"trainee, undergraduate OR graduate",115,12,0,,100,1,5,0,hotel,0,0,1,1,1,0,0,0,0,1,1,0,1,0,0,0,0,0,0
+Society for Clinical and Experimental Hypnosis,NA,NA,non-member,0,12,0,,330,0,5,0,online,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Society for Clinical and Experimental Hypnosis,NA,NA,regular,185,12,0,,280,0,5,0,online,1,0,1,1,0,0,0,1,1,1,0,1,0,1,0,0,0,0,0
+Society for Clinical and Experimental Hypnosis,NA,NA,"trainee, graduate",49,12,0,,110,0,5,0,online,1,0,1,1,0,0,0,1,0,0,0,1,0,1,0,0,0,0,0
+Society for Experimental Biology and Medicine,NA,NA,non-member,0,12,0,,60,0,4,0,convention center,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+Society for Experimental Biology and Medicine,NA,NA,regular,120,12,0,,50,1,4,0,convention center,1,0,1,0,0,0,0,0,1,1,1,1,0,0,0,0,0,0,0
+Society for Experimental Biology and Medicine,NA,NA,"trainee, postgraduate",60,12,0,,50,1,4,0,convention center,1,0,1,0,0,0,0,0,1,1,1,1,0,0,0,0,0,0,0
+Society for Experimental Biology and Medicine,NA,NA,"trainee, undergraduate OR graduate",60,indefinite,0,,25,1,4,0,convention center,1,0,1,0,0,0,0,0,0.5,1,1,1,0,0,0,0,0,0,0
+Society for Experimental Mechanics,NA,NA,life,1500,indefinite,0,,1025,1,4,1,hotel,0,0,1,0,0,0,0.5,1,0,1,0,0,1,0,0,0,0,1,0
+Society for Experimental Mechanics,NA,NA,non-member,0,12,0,,1225,0,4,1,hotel,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
+Society for Experimental Mechanics,NA,NA,regular,100,12,0,,1025,1,4,1,hotel,0,0,1,0,0,0,0.5,1,0,1,0,0,1,0,0,0,0,1,0
+Society for Experimental Mechanics,NA,NA,"trainee, graduate",50,12,0,,350,1,4,1,hotel,0,0,1,0,0,0,0.5,1,0,1,0,0,1,0,0,0,0,1,0
+Society for Experimental Mechanics,NA,NA,"trainee, undergraduate",35,12,0,,350,1,4,1,hotel,0,0,1,0,0,0,0.5,1,0,1,0,0,1,0,0,0,0,1,0
+Society for Industrial and Applied Mathematics,NA,NA,affiliate,132,12,0,,615,1,4,0.5,convention center,0,0,1,1,0,0,0.5,1,1,1,1,0,1,0,1,1,0,1,0
+Society for Industrial and Applied Mathematics,NA,NA,early career,143,12,1,time from graduation,440,1,4,0.5,convention center,0,0,1,1,0,0,0.5,1,1,1,1,0,1,0,1,0,0,1,0
+Society for Industrial and Applied Mathematics,NA,NA,emerging nations,15,12,1,career stage,350,1,4,0.5,convention center,0,0,1,0,0,0,0.5,1,1,1,1,0,1,0,1,0,0,1,0
+Society for Industrial and Applied Mathematics,NA,NA,non-member,0,12,0,,829,0,4,0.5,convention center,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+Society for Industrial and Applied Mathematics,NA,NA,regular,189,12,0,,615,1,4,0.5,convention center,0,0,1,1,0,0,0.5,1,1,1,1,0,1,0,1,0,0,1,0
+Society for Industrial and Applied Mathematics,NA,NA,"trainee, undergraduate OR graduate",25,12,1,institution,190,1,4,0.5,convention center,0,0,1,1,0,0,0.5,1,1,1,1,0,1,0,1,0,0,1,0
+Society for Industrial and Organizational Psychology,NA,NA,affiliate,59,12,0,,693,1,4,1,hotel,1,0,1,0,0,0,0.5,1,0,0,0,0,1,0,0,0,0,0,1
+Society for Industrial and Organizational Psychology,NA,NA,affiliate,199,12,0,,505,1,4,1,hotel,1,0,1,0,0,0,0.5,1,1,0,1,0,1,0,1,0,0,0,1
+Society for Industrial and Organizational Psychology,NA,NA,fellow,199,12,0,,505,1,4,1,hotel,1,0,1,0,0,0,0.5,1,1,1,1,0,1,0,1,0,0,0,1
+Society for Industrial and Organizational Psychology,NA,NA,non-member,0,12,0,,770,0,4,1,hotel,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Society for Industrial and Organizational Psychology,9000,1,regular,199,12,0,,505,1,4,1,hotel,1,0,1,0,0,0,0.5,1,1,1,1,0,1,0,1,0,0,0,1
+Society for Industrial and Organizational Psychology,NA,NA,"trainee, undergraduate OR graduate",80,12,0,,209,1,4,1,hotel,1,0,1,0,0,0,0.5,1,1,0,1,0,1,0,0,0,0,0,1
+Society for Integrative and Comparative Biology,NA,NA,K-12 educator,65,12,0,,294,1,5,0.5,hotel,0,0,1,0,0,0,1,0,1,1,1,1,1,0,0,0,0,0,0
+Society for Integrative and Comparative Biology,NA,NA,life,3280,indefinite,0,,582,1,5,0.5,hotel,0,0,1,0,0,0,1,0,1,1,1,1,1,0,0,0,0,0,0
+Society for Integrative and Comparative Biology,NA,NA,non-member,0,12,0,,816,0,5,0.5,hotel,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Society for Integrative and Comparative Biology,NA,NA,regular,125,12,0,,582,1,5,0.5,hotel,0,0,1,0,0,0,1,0,1,1,1,1,1,0,0,0,0,0,0
+Society for Integrative and Comparative Biology,NA,NA,retired,85,12,0,,435,1,5,0.5,hotel,0,0,1,0,0,0,1,0,1,1,1,1,1,0,0,0,0,0,0
+Society for Integrative and Comparative Biology,NA,NA,"trainee, graduate",65,12,0,,277,1,5,0.5,hotel,0,0,1,0,0,0,1,0,1,1,1,1,1,0,0,0,0,0,0
+Society for Integrative and Comparative Biology,NA,NA,"trainee, postgraduate",70,12,0,,400,1,5,0.5,hotel,0,0,1,0,0,0,1,0,1,1,1,1,1,0,0,0,0,0,0
+Society for Integrative and Comparative Biology,NA,NA,"trainee, undergraduate",65,12,0,,277,1,5,0.5,hotel,0,0,1,0,0,0,1,0,1,1,1,1,1,0,0,0,0,0,0
+Society for Investigative Dermatology,NA,NA,affiliate,125,12,0,,949,1,4,0.5,hotel,1,0,0,0,0.5,0,0,0,0,0,1,0,1,0,0,1,0,0,0
+Society for Investigative Dermatology,NA,NA,non-member,0,12,0,,1500,0,4,0.5,hotel,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Society for Investigative Dermatology,NA,NA,regular,300,12,0,,899,1,4,0.5,hotel,1,0,1,1,0.5,0,0,0,1,1,1,0,1,0,0,0,0,0,0
+Society for Investigative Dermatology,NA,NA,"trainee, postgraduate",75,12,0,,619,1,4,0.5,hotel,1,0,1,0,0,0,0,0,0,1,1,0,1,0,0,0,0,0,0
+Society for Investigative Dermatology,NA,NA,"trainee, undergraduate OR graduate",75,12,0,,199,1,4,0.5,hotel,1,0,1,0,0,0,0,0,0,1,1,0,1,0,0,0,0,0,0
+Society for Modeling and Simulation International,NA,NA,emerging nations,79,12,0,,350,1,4,0,educational institution,0,0,1,0,0,0,0.5,0,1,1,1,1,0,0,0,0,0,0,0
+Society for Modeling and Simulation International,NA,NA,non-member,0,12,0,,810,0,4,0,educational institution,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+Society for Modeling and Simulation International,NA,NA,regular,119,12,0,,650,1,4,0,educational institution,0,0,1,0,0,0,0.5,0,1,1,1,1,0,0,0,0,0,0,0
+Society for Modeling and Simulation International,NA,NA,retired,59,12,0,,350,1,4,0,educational institution,0,0,1,0,0,0,0.5,0,1,1,1,1,0,0,0,0,0,0,0
+Society for Modeling and Simulation International,NA,NA,"trainee, undergraduate OR graduate",29,12,0,,350,1,4,0,educational institution,0,0,0.5,0,0,0,0.5,0,1,1,1,1,0,0,0,0,0,0,0
+Society for Neuroscience,NA,NA,emerging nations,90,12,1,country of residence,240,1,5,0,convention center,1,0,1,0,0.5,0,0,1,1,1,1,1,1,0,0,0,0,0,0
+Society for Neuroscience,NA,NA,non-member,0,12,0,,1420,,5,0,convention center,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+Society for Neuroscience,NA,NA,regular,240,12,0,,790,1,5,0,convention center,1,0,1,0,0.5,0,0,1,1,1,1,1,1,0,0,0,0,0,0
+Society for Neuroscience,NA,NA,retired,0,12,0,,790,1,5,0,convention center,1,0,1,0,0.5,0,0,1,1,1,1,1,1,0,0,0,0,0,0
+Society for Neuroscience,NA,NA,"trainee, graduate",90,12,0,,395,1,5,0,convention center,1,0,1,0,0.5,0,0,1,1,1,1,1,1,0,0,0,0,0,0
+Society for Neuroscience,NA,NA,"trainee, postgraduate",180,12,0,,595,1,5,0,convention center,1,0,1,0,0.5,0,0,1,1,1,1,1,1,0,0,0,0,0,0
+Society for Neuroscience,NA,NA,"trainee, undergraduate",37,12,0,,200,1,5,0,convention center,1,0,1,0,0.5,0,0,1,1,1,1,1,1,0,0,0,0,0,0
+Society for Psychophysiological Research,NA,NA,early career,82,12,0,,665.5,1,4,0,hotel,1,0,1,0,0,0,0.5,0,0,0,1,1,0,0,1,0,0,0,0
+Society for Psychophysiological Research,NA,NA,non-member,0,12,0,,1028.5,0,4,0,hotel,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
+Society for Psychophysiological Research,NA,NA,regular,110,12,0,,665.5,1,4,0,hotel,1,0,1,0,0,0,0.5,0,0,0,1,1,0,0,1,0,0,0,0
+Society for Psychophysiological Research,NA,NA,retired,38,12,0,,423.5,1,4,0,hotel,1,0,1,0,0,0,0.5,0,0,0,1,1,0,0,1,0,0,0,0
+Society for Psychophysiological Research,NA,NA,"trainee, postgraduate",38,12,0,,308.55,1,4,0,hotel,1,0,1,0,0,0,0.5,0,0,0,1,1,0,0,1,0,0,0,0
+Society for Psychophysiological Research,NA,NA,"trainee, undergraduate OR graduate",38,12,0,,308.55,1,4,0,hotel,1,0,1,0,0,0,0.5,0,0,0,1,1,0,0,1,0,0,0,0
+Society for Research in Child Development,NA,NA,early career,95,12,1,type of degree,375,1,3,1,convention center,1,0,1,0,0,0,1,1,1,1,1,1,1,1,0,0,0,0,1
+Society for Research in Child Development,NA,NA,emerging nations,5,12,0,,70,1,3,1,convention center,1,0,1,0,0,0,1,1,1,1,1,1,1,1,0,0,0,0,1
+Society for Research in Child Development,NA,NA,non-member,0,12,0,,800,0,3,0,convention center,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+Society for Research in Child Development,4690,1,regular,260,12,1,income,550,1,3,1,convention center,1,0,1,0,0,0,1,1,1,1,1,1,1,1,0,0,0,0,1
+Society for Research in Child Development,NA,NA,retired,260,12,1,income,375,1,3,1,convention center,1,0,1,0,0,0,1,1,1,1,1,1,1,1,0,0,0,0,1
+Society for Research in Child Development,NA,NA,"trainee, graduate",60,12,0,,245,1,3,1,convention center,1,0,1,0,0,0,1,1,1,1,1,1,1,1,0,0,0,0,1
+Society for Research in Child Development,NA,NA,"trainee, undergraduate",35,12,0,,245,1,3,1,convention center,1,0,1,0,0,0,1,1,0,0,1,1,1,1,0,0,0,0,1
+Society for Social Studies of Science,NA,NA,emerging nations,50,12,0,,450,1,4,0.5,hotel,0,0,1,1,0,0,0.5,1,1,1,1,1,0,0,0,0,0,0,0
+Society for Social Studies of Science,NA,NA,non-member,0,12,0,,650,1,4,0.5,hotel,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+Society for Social Studies of Science,NA,NA,regular,50,12,1,income,550,1,4,0.5,hotel,0,0,1,1,0,0,0.5,1,1,1,1,1,0,0,0,0,0,0,0
+Society for Social Studies of Science,NA,NA,"trainee, undergraduate OR graduate",25,12,0,,300,1,4,0.5,hotel,0,0,1,1,0,0,0.5,1,1,1,1,1,0,0,0,0,0,0,0
+Society for the History of Technology,NA,NA,non-member,0,12,0,,UPCOMING,0,3,0,educational institution,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+Society for the History of Technology,NA,NA,regular,110,12,0,,UPCOMING,1,3,0,educational institution,0,0,1,1,0,0,0.5,1,1,1,1,0,0,0,0,0,0,0,0
+Society for the History of Technology,NA,NA,retired,50,12,0,,UPCOMING,1,3,0,educational institution,0,0,1,1,0,0,0.5,1,1,1,1,0,0,0,0,0,0,0,0
+Society for the History of Technology,NA,NA,"trainee, undergraduate OR graduate",30,12,0,,UPCOMING,1,3,0,educational institution,0,0,1,1,0,0,0.5,1,1,1,1,0,0,0,0,0,0,0,0
+Society for the Scientific Study of Sexuality,NA,NA,non-member,0,12,0,,865,0,5,0,hotel,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Society for the Scientific Study of Sexuality,NA,NA,regular,199,12,0,,625,1,5,0,hotel,1,0,1,0.5,0,0,0.5,1,1,1,1,0,0,1,1,0,0,0,0
+Society for the Scientific Study of Sexuality,NA,NA,"trainee, undergraduate OR graduate",99,12,0,,425,1,5,0,hotel,1,0,1,0.5,0,0,0.5,1,1,1,1,0,0,1,1,0,0,0,0
+Society for the Study of Evolution ,NA,NA,emerging nations,33,12,1,country of residence,0,1,5,0.5,convention center,1,0,1,0,1,0,0,1,1,1,1,0,1,1,0,0,0,0,0
+Society for the Study of Evolution ,NA,NA,K-12 educator,30,12,0,,600,1,5,0.5,convention center,1,0,1,0,1,0,0,1,1,1,1,0,1,1,0,0,0,0,0
+Society for the Study of Evolution ,NA,NA,life,1000,indefinite,0,,600,1,5,0.5,convention center,1,0,1,0,1,0,0,1,1,1,1,0,1,1,0,0,0,0,0
+Society for the Study of Evolution ,NA,NA,non-member,0,12,0,,775,,5,0.5,convention center,0,0,0,0,0,0,0,1,0,0,0,0,1,0,0,0,0,0,0
+Society for the Study of Evolution ,3834,1,regular,65,12,0,,600,1,5,0.5,convention center,1,0,1,0,1,0,0,1,1,1,1,0,1,1,0,0,0,0,0
+Society for the Study of Evolution ,NA,NA,retired,30,12,0,,600,1,5,0.5,convention center,1,0,1,0,1,0,0,1,1,1,1,0,1,1,0,0,0,0,0
+Society for the Study of Evolution ,NA,NA,"trainee, postgraduate",45,12,0,,500,1,5,0.5,convention center,1,0,1,0,1,0,0,1,1,1,1,0,1,1,0,0,0,0,0
+Society for the Study of Evolution ,NA,NA,"trainee, undergraduate OR graduate",30,12,0,,400,1,5,0.5,convention center,1,0,1,0,1,0,0,1,1,1,1,0,1,1,0,0,0,0,0
+Society of American Foresters,NA,NA,early career,75,12,1,time from graduation,550,1,4,0.5,convention center,0,0,0,0,0,0,0,1,0,1,1,1,1,0,0,0,1,1,1
+Society of American Foresters,NA,NA,non-member,0,12,0,,770,0,4,0.5,convention center,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Society of American Foresters,NA,NA,regular,125,12,0,,550,1,4,0.5,convention center,0,0,0,0,0,0,0,1,0,1,1,1,1,0,0,0,1,1,1
+Society of American Foresters,NA,NA,regular,180,12,0,,515,1,4,0.5,convention center,0,0,0,0,0,0,0,1,0,1,1,1,1,0,0,0,1,1,1
+Society of American Foresters,NA,NA,retired,85,12,0,,515,1,4,0.5,convention center,0,0,0,0,0,0,0,1,0,1,1,1,1,0,0,0,1,1,1
+Society of American Foresters,NA,NA,"trainee, undergraduate OR graduate",25,12,0,,235,1,4,0.5,convention center,1,0,0,0,0,0,0,1,0,1,1,1,1,0,1,0,1,1,1
+Society of Systematic Biologists,NA,NA,emerging nations,24,12,0,,400,1,5,0.5,convention center,0,0,1,0,1,0,0,1,1,0,1,0,0,1,0,0,0,0,0
+Society of Systematic Biologists,NA,NA,life,1163,indefinite,0,,600,1,5,0.5,convention center,0,0,1,1,1,0,0,1,1,0,1,0,0,1,0,0,0,0,0
+Society of Systematic Biologists,NA,NA,non-member,0,12,0,,775,0,5,0.5,convention center,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Society of Systematic Biologists,NA,NA,regular,64,12,0,,600,1,5,0.5,convention center,0,0,1,1,1,0,0,1,1,0,1,0,0,1,0,0,0,0,0
+Society of Systematic Biologists,NA,NA,retired,16,12,0,,600,1,5,0.5,convention center,0,0,1,1,1,0,0,1,1,0,1,0,0,1,0,0,0,0,0
+Society of Systematic Biologists,NA,NA,"trainee, graduate OR postgraduate",28,12,0,,400,1,5,0.5,convention center,0,0,1,1,1,0,0,1,1,0,1,0,0,1,0,0,0,0,0
+Society of Toxicology,NA,NA,affiliate,173,12,0,,560,1,5,1,convention center,0,0,1,0.5,0,0,0.5,1,1,1,1,1,1,1,0,0,0,0,0
+Society of Toxicology,NA,NA,non-member,0,12,0,,955,0,5,1,convention center,0,0,0.5,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+Society of Toxicology,NA,NA,regular,173,12,0,,560,1,5,1,convention center,0,0,1,0.5,0,0,0.5,1,1,1,1,1,1,1,0,0,0,0,0
+Society of Toxicology,NA,NA,retired,0,12,0,,185,1,5,1,convention center,0,0,0.5,0.5,0,0,0.5,1,1,1,1,1,1,1,0,0,0,0,0
+Society of Toxicology,NA,NA,retired,0,12,0,,185,1,5,1,convention center,0,0,1,0.5,0,0,0.5,1,1,1,1,1,1,1,0,0,0,0,0
+Society of Toxicology,NA,NA,"trainee, graduate",30,12,0,,155,1,5,1,convention center,0,0,0.5,0.5,0,0,0.5,1,0,0,1,1,1,1,0,0,0,0,0
+Society of Toxicology,NA,NA,"trainee, postgraduate",50,12,0,,175,1,5,1,convention center,0,0,0.5,0.5,0,0,0.5,1,0,0,1,1,1,1,0,0,0,0,0
+Soil and Water Conservation Society,NA,NA,early career,75,12,0,,500,1,4,0.5,hotel,1,1,1,0,0.5,0,0.5,1,0,0,1,0,1,0,0,0,0,0,0
+Soil and Water Conservation Society,NA,NA,emerging nations,36,12,0,,400,1,4,1,hotel,1,1,1,0,0.5,0,0.5,1,0,0,1,0,1,0,0,0,0,0,0
+Soil and Water Conservation Society,NA,NA,non-member,0,12,0,,650,1,4,0.5,hotel,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Soil and Water Conservation Society,NA,NA,regular,115,12,0,,500,1,4,0.5,hotel,1,1,1,0,0.5,0,0.5,1,0,0,1,0,1,0,0,0,0,0,0
+Soil and Water Conservation Society,NA,NA,retired,75,12,0,,400,1,4,0.5,hotel,1,1,1,0,0.5,0,0.5,1,0,0,1,0,1,0,0,0,0,0,0
+Soil and Water Conservation Society,NA,NA,"trainee, undergraduate OR graduate",40,12,0,,250,1,4,0.5,hotel,1,1,1,0,0.5,0,0.5,1,0,0,1,0,1,0,0,0,0,0,0
+Soil Science Society of America,NA,NA,non-member,0,12,0,,1100,0,4,0,convention center,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+Soil Science Society of America,8000,1,regular,145,12,0,,800,1,4,0,convention center,0.5,0,1,0,0.5,0,1,1,1,0,1,1,1,1,1,0.5,0,0,0
+Soil Science Society of America,NA,NA,retired,75,12,0,,430,1,4,0,convention center,0.5,0,1,0,0.5,0,1,1,1,0,1,1,1,1,1,0.5,0,0,0
+Soil Science Society of America,NA,NA,"trainee, graduate",55,12,0,,430,1,4,0,convention center,0.5,0,1,0,0.5,0,1,1,1,0,1,1,1,1,1,0.5,0,0,0
+Soil Science Society of America,NA,NA,"trainee, undergraduate",35,12,0,,155,1,4,0,convention center,0.5,0,1,0,0.5,0,1,1,1,0,1,1,1,1,1,0.5,0,0,0
+The Electrochemical Society,NA,NA,non-member,0,12,0,,965,0,5,0.5,hotel,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+The Electrochemical Society,NA,NA,regular,115,12,0,,805,1,5,0.5,hotel,1,0,1,0,0.5,1,1,1,0,0,1,1,1,0,1,0,0,0,0
+The Electrochemical Society,NA,NA,retired,0,12,0,,0,1,5,0.5,hotel,1,0,1,0,0.5,1,1,1,0,0,1,1,1,0,1,0,0,0,0
+The Electrochemical Society,NA,NA,"trainee, undergraduate OR graduate",15,12,0,,375,1,5,0.5,hotel,1,0,1,0,0.5,1,1,1,0,0,1,1,1,0,1,0,0,0,0
+The Wildlife Society,NA,NA,early career,57,12,0,,300,1,4,0,convention center,1,0,1,0,0,1,1,1,1,1,0,1,1,0,1,0,1,0,1
+The Wildlife Society,NA,NA,life,2350,indefinite,0,,700,1,4,0,convention center,1,0,1,0,0,1,1,1,1,1,0,1,1,0,1,0,1,0,1
+The Wildlife Society,NA,NA,non-member,0,12,0,,900,0,4,0,convention center,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+The Wildlife Society,NA,NA,regular,94,12,0,,700,1,4,0,convention center,1,0,1,0,0,1,1,1,1,1,0,1,1,0,1,0,1,0,1
+The Wildlife Society,NA,NA,retired,57,12,0,,350,1,4,0,convention center,1,0,1,0,0,1,1,1,1,1,0,1,1,0,1,0,1,0,1
+The Wildlife Society,NA,NA,"trainee, undergraduate",47,12,0,,250,1,4,0,convention center,1,0,1,0,0,1,1,1,1,1,1,1,1,0,1,0,1,0,1
